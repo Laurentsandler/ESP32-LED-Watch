@@ -24,5 +24,5 @@ Run `idf.py monitor` and touch the case: the log prints `touch delta`.
 Adjust `CAP_SENSITIVITY` and `CAP_THRESHOLD` at the top of `main/main.c`.
 
 ## Notes
-- Time is set from the build time when the RTC lost power (first boot).
-- `CONFIG_RTC_CLK_SRC_EXT_OSC` makes the ESP32 RTC run from the RV-3032's ±2.5 ppm 32.768 kHz output.
+- Time is set from the build time after a full power loss (first boot); it keeps running through deep sleep.
+- `CONFIG_RTC_CLK_SRC_EXT_CRYS` runs the ESP32 RTC from the 32.768 kHz crystal (±20 ppm).

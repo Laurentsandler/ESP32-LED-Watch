@@ -26,21 +26,19 @@ static const char *TAG = "watch";
 #define PIN_SDA        2
 #define PIN_SCL        8
 #define PIN_TOUCH_INT  3   // CAP1203 ALERT#, active low, 100k pull-up
-#define PIN_RTC_INT    5   // RV-3032 INT#, active low
 #define PIN_CHRG      20   // TP4054 CHRG#, low = charging
 #define VBAT_ADC_CH   ADC_CHANNEL_4   // GPIO4, 1M/1M divider
 #define NUM_LEDS       8
 #define LED_BRIGHT    40   // 0-255, keep low for battery life
 
-// ---- I2C addresses ----
-#define RV3032_ADDR 0x51
+// ---- I2C address ----
 #define CAP1203_ADDR 0x28
 
 // ---- Touch tuning (CAP1203). Adjust after watching the "touch delta" log. ----
 #define CAP_SENSITIVITY 0x2F   // reg 0x1F: DELTA_SENSE bits 6:4 (0x0F=128x most sensitive ... 0x7F=1x)
 #define CAP_THRESHOLD   0x40   // reg 0x30: touch threshold on CS1 (default 0x40)
 
-static i2c_master_dev_handle_t rtc_dev, cap_dev;
+static i2c_master_dev_handle_t cap_dev;
 static led_strip_handle_t strip;
 
 // -------------------- I2C helpers --------------------
@@ -52,45 +50,32 @@ static esp_err_t reg_write1(i2c_master_dev_handle_t d, uint8_t reg, uint8_t v) {
 static esp_err_t reg_read(i2c_master_dev_handle_t d, uint8_t reg, uint8_t *v, size_t n) {
     return i2c_master_transmit_receive(d, &reg, 1, v, n, 100);
 }
-static uint8_t bcd2bin(uint8_t b) { return (b >> 4) * 10 + (b & 0x0F); }
-static uint8_t bin2bcd(uint8_t b) { return ((b / 10) << 4) | (b % 10); }
 
 static void i2c_init(void) {
     i2c_master_bus_config_t bc = { .i2c_port = 0, .sda_io_num = PIN_SDA, .scl_io_num = PIN_SCL,
         .clk_source = I2C_CLK_SRC_DEFAULT, .glitch_ignore_cnt = 7 };   // external 10k pull-ups on board
     i2c_master_bus_handle_t bus;
     ESP_ERROR_CHECK(i2c_new_master_bus(&bc, &bus));
-    i2c_device_config_t rc = { .dev_addr_length = I2C_ADDR_BIT_LEN_7, .device_address = RV3032_ADDR, .scl_speed_hz = 400000 };
     i2c_device_config_t cc = { .dev_addr_length = I2C_ADDR_BIT_LEN_7, .device_address = CAP1203_ADDR, .scl_speed_hz = 400000 };
-    ESP_ERROR_CHECK(i2c_master_bus_add_device(bus, &rc, &rtc_dev));
     ESP_ERROR_CHECK(i2c_master_bus_add_device(bus, &cc, &cap_dev));
 }
 
-// -------------------- RV-3032 RTC (TCXO, +-2.5 ppm) --------------------
-// Its CLKOUT (32.768 kHz, on by default) drives the ESP32's RTC slow clock
-// (CONFIG_RTC_CLK_SRC_EXT_OSC), so time stays accurate in deep sleep without Wi-Fi.
+// -------------------- Timekeeping --------------------
+// The ESP32 RTC runs from the external 32.768 kHz crystal (CONFIG_RTC_CLK_SRC_EXT_CRYS) and keeps
+// counting through deep sleep. After a full power loss (battery disconnected) time restarts from build time.
+#include "esp_system.h"
 static int month_from_str(const char *m) {
     const char *ms = "JanFebMarAprMayJunJulAugSepOctNovDec";
     return (strstr(ms, m) - ms) / 3 + 1;
 }
-static void rtc_init_and_sync(void) {
-    uint8_t status = 0;
-    if (reg_read(rtc_dev, 0x0D, &status, 1) != ESP_OK) { ESP_LOGE(TAG, "RV-3032 not found"); return; }
-    if (status & 0x03) {   // PORF / VLF -> time invalid, set from build time
-        char mon[4]; int d, y, h, mi, s;
-        sscanf(__DATE__, "%3s %d %d", mon, &d, &y); sscanf(__TIME__, "%d:%d:%d", &h, &mi, &s);
-        uint8_t t[7] = { bin2bcd(s), bin2bcd(mi), bin2bcd(h), 1, bin2bcd(d), bin2bcd(month_from_str(mon)), bin2bcd(y % 100) };
-        reg_write(rtc_dev, 0x01, t, 7);
-        reg_write1(rtc_dev, 0x0D, 0x00);
-        ESP_LOGW(TAG, "RTC was reset, set to build time %s %s", __DATE__, __TIME__);
-    }
-    uint8_t t[7];
-    if (reg_read(rtc_dev, 0x01, t, 7) == ESP_OK) {
-        struct tm tm = { .tm_sec = bcd2bin(t[0] & 0x7F), .tm_min = bcd2bin(t[1] & 0x7F), .tm_hour = bcd2bin(t[2] & 0x3F),
-                         .tm_mday = bcd2bin(t[4]), .tm_mon = bcd2bin(t[5]) - 1, .tm_year = bcd2bin(t[6]) + 100 };
-        struct timeval tv = { .tv_sec = mktime(&tm) };
-        settimeofday(&tv, NULL);
-    }
+static void time_init(void) {
+    if (esp_reset_reason() != ESP_RST_POWERON && time(NULL) > 1700000000) return;   // still valid
+    char mon[4]; int d, y, h, mi, s;
+    sscanf(__DATE__, "%3s %d %d", mon, &d, &y); sscanf(__TIME__, "%d:%d:%d", &h, &mi, &s);
+    struct tm tm = { .tm_sec = s, .tm_min = mi, .tm_hour = h, .tm_mday = d, .tm_mon = month_from_str(mon) - 1, .tm_year = y - 1900 };
+    struct timeval tv = { .tv_sec = mktime(&tm) };
+    settimeofday(&tv, NULL);
+    ESP_LOGW(TAG, "time set to build time %s %s", __DATE__, __TIME__);
 }
 
 // -------------------- CAP1203 touch --------------------
@@ -166,12 +151,12 @@ void app_main(void) {
     gpio_config_t out = { .pin_bit_mask = 1ULL << PIN_LED_EN, .mode = GPIO_MODE_OUTPUT };
     gpio_config(&out);
     gpio_set_level(PIN_LED_EN, 0);
-    gpio_config_t in = { .pin_bit_mask = (1ULL << PIN_CHRG) | (1ULL << PIN_TOUCH_INT) | (1ULL << PIN_RTC_INT),
+    gpio_config_t in = { .pin_bit_mask = (1ULL << PIN_CHRG) | (1ULL << PIN_TOUCH_INT),
                          .mode = GPIO_MODE_INPUT, .pull_up_en = GPIO_PULLUP_ENABLE };
     gpio_config(&in);
 
     i2c_init();
-    rtc_init_and_sync();
+    time_init();
     cap_init();
 
     int mv = vbat_mv();
@@ -193,10 +178,10 @@ void app_main(void) {
         ESP_LOGW(TAG, "battery low, LEDs disabled");
     }
 
-    // Wait for finger release, clear touch interrupt, then deep sleep until next touch / RTC alarm.
+    // Wait for finger release, clear touch interrupt, then deep sleep until the next touch.
     for (int i = 0; i < 30 && cap_delta() > CAP_THRESHOLD / 2; i++) vTaskDelay(pdMS_TO_TICKS(100));
     cap_clear_int();
-    ESP_ERROR_CHECK(esp_deep_sleep_enable_gpio_wakeup((1ULL << PIN_TOUCH_INT) | (1ULL << PIN_RTC_INT), ESP_GPIO_WAKEUP_GPIO_LOW));
+    ESP_ERROR_CHECK(esp_deep_sleep_enable_gpio_wakeup((1ULL << PIN_TOUCH_INT), ESP_GPIO_WAKEUP_GPIO_LOW));
     ESP_LOGI(TAG, "sleeping");
     esp_deep_sleep_start();
 }

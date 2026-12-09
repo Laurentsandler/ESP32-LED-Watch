@@ -105,6 +105,23 @@ HOW TO USE
 
 **Total time spent: TODO h**
 
+## December 9, 2026: Cost optimization
+
+- **Swapped the TCXO RTC for a plain crystal.** The RV-3032 ($3.65 + extended fee) became a 32.768 kHz crystal (Q13FC13500004, JLC Basic) on the ESP32's 32K pins. Accuracy goes from ±2.5 ppm to ±20 ppm, but it's a ~$7 saving per board in parts and fees.
+- **Cut extended parts from 12 to 8.**
+  - 24 nH crystal inductor → 0 Ω (Espressif allows it)
+  - 1.2 pF → 1.0 pF (JLC Preferred)
+  - TP4054 → TP4054-42-SOT25R (Preferred, same pinout)
+  - RT9080 → AP2112K-3.3(MS) (cheaper, same 2 µA / 600 mA, same pinout)
+  - Looked for Basic/Preferred USB-C, 40 MHz crystals and LDOs: none exist that keep the same function.
+- **Tried 2 layers and failed.** The crystal traces are forced to 0 vias, and the dense 2-layer board couldn't route them, even with hand-routed traces. Reverted to 4 layers (the price difference for a 30 mm board is small).
+- **Via size.** Found JLC charges extra for 0.2 mm holes with pads < 0.45 mm → set vias to 0.45/0.2 mm.
+- TODO: thoughts
+
+![Cost-optimized board](images/pcb.png)
+
+**Total time spent: TODO h**
+
 ## TODO date: Case CAD
 
 - TODO: case design in Fusion/Onshape, strap mount, battery pocket, foil electrode spot, USB-C cutout

@@ -4,8 +4,8 @@
     "generator": "circuit-json-to-kicad",
     "generator_version": "0.0.1",
     "project_name": "Watch",
-    "created": "2026-12-09T13:52:32.095Z",
-    "modified": "2026-12-09T13:52:32.095Z"
+    "created": "2026-12-09T17:03:10.811Z",
+    "modified": "2026-12-09T17:03:10.811Z"
   },
   "meta": {
     "version": 1
@@ -36,7 +36,7 @@
       {
         "name": "Default",
         "track_width": 0.1,
-        "via_diameter": 0.3,
+        "via_diameter": 0.45,
         "via_drill": 0.2,
         "clearance": 0.1
       }
@@ -62,9 +62,9 @@
     },
     "design_settings": {
       "rules": {
-        "min_via_annular_width": 0.04999999999999999,
+        "min_via_annular_width": 0.125,
         "min_hole_clearance": 0.2,
-        "min_via_diameter": 0.3,
+        "min_via_diameter": 0.45,
         "min_track_width": 0.1,
         "min_through_hole_diameter": 0.2,
         "min_copper_edge_clearance": 0.2
@@ -74,7 +74,7 @@
   },
   "sheets": [
     [
-      "64ab6961-97ca-462c-92f5-2bfc6d5fa3d9",
+      "3ec68f8f-87c4-45a9-bb0f-c58a4c25593b",
       "Root"
     ]
   ]
