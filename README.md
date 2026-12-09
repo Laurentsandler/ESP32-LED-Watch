@@ -19,7 +19,7 @@ _TODO_
 - **USB-C** (16-pin) charging + native USB flashing, no button needed
 - **TP4054** Li-ion charger (100 mA), **AP2112K-3.3** 2 µA-Iq 600 mA LDO
 - LED rail switched off by a P-MOSFET → **0 µA** LED leakage when dark
-- 4-layer, 0.8 mm, all 0402 passives, JLCPCB-assembled (both sides), only 8 JLC extended parts
+- 4-layer, 0.8 mm, all 0402 passives, JLCPCB-assembled (both sides), only 9 JLC extended parts
 
 ## How it works
 | Side | Contents |
@@ -104,7 +104,7 @@ Prices: JLCPCB/LCSC unit prices for 5 boards. Rows marked TODO/ESTIMATE must be 
 | 12p | 0402CG120J500NT | C12,C13 | 2 | 0.0019 | 0.02 | [link](https://www.lcsc.com/product-detail/C1547.html) |
 | 1p | 0402CG1R0C500NT | C14,C15 | 2 | 0.0026 | 0.03 | [link](https://www.lcsc.com/product-detail/C1550.html) |
 | RFECA3216060A1T | RFECA3216060A1T | ANT1 | 1 | 0.0472 | 0.24 | [link](https://www.lcsc.com/product-detail/C127620.html) |
-| Q13FC13500004 | Q13FC13500004 | Y2 | 1 | 0.1496 | 0.75 | [link](https://www.lcsc.com/product-detail/C32346.html) |
+| SF32WK32768D31T002 | SF32WK32768D31T002 | Y2 | 1 | 0.1664 | 0.83 | [link](https://www.lcsc.com/product-detail/C271654.html) |
 | 18p | 0402CG180J500NT | C19,C22 | 2 | 0.0018 | 0.02 | [link](https://www.lcsc.com/product-detail/C1549.html) |
 | CAP1203-1-AC3-TR | CAP1203-1-AC3-TR | U5 | 1 | 1.7276 | 8.64 | [link](https://www.lcsc.com/product-detail/C2652075.html) |
 | 100k | 0402WGF1003TCE | R15,R8,R9 | 3 | 0.0010 | 0.01 | [link](https://www.lcsc.com/product-detail/C25741.html) |
@@ -113,11 +113,11 @@ Prices: JLCPCB/LCSC unit prices for 5 boards. Rows marked TODO/ESTIMATE must be 
 | XL-1615RGBC-2812B | XL-1615RGBC-2812B | F1,F2,F3,F4,F5,F6,F7,F8 | 8 | 0.0591 | 2.36 | [link](https://www.lcsc.com/product-detail/C5349954.html) |
 | PCB fabrication | 4-layer, 0.8 mm, 30 mm round, 5 pcs |  | 1 | 8.00 | 8.00 | [link](https://jlcpcb.com/quote) |
 | PCBA setup + stencil | Standard PCBA, both sides |  | 1 | 40.00 | 40.00 | [link](https://jlcpcb.com/quote) |
-| Extended part loading fee | 8 extended parts x $3 |  | 8 | 3.00 | 24.00 | [link](https://jlcpcb.com/quote) |
+| Extended part loading fee | 9 extended parts x $3 |  | 8 | 3.00 | 24.00 | [link](https://jlcpcb.com/quote) |
 | LiPo battery | 3.7 V ~100-150 mAh pouch cell (e.g. 401230) | BAT_P/BAT_N | 1 | 0.00 | 0.00 | TODO product link |
 | Copper foil tape | Touch electrode on case lid | TP_TOUCH | 1 | 0.00 | 0.00 | TODO product link |
 | Wire | Thin wire pad -> foil |  | 1 | 0.00 | 0.00 | TODO product link |
 | 3D-printed case | PLA/PETG, pro-rated filament |  | 1 | 0.00 | 0.00 | TODO |
 | Watch strap | 20 mm strap |  | 1 | 0.00 | 0.00 | TODO product link |
 | Shipping | JLCPCB shipping |  | 1 | 0.00 | 0.00 | [link](https://jlcpcb.com/quote) |
-| **Total including shipping** | | | | | **98.78** | |
+| **Total including shipping** | | | | | **101.86** | |

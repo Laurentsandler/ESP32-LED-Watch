@@ -17,7 +17,7 @@ ESP32-C3FH4,ESP32-C3FH4,U1,1,5,2.1906,10.95,JLCPCB/LCSC (assembled by JLC),https
 12p,0402CG120J500NT,"C12,C13",2,10,0.0019,0.02,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C1547.html,C1547 - JLC Basic
 1p,0402CG1R0C500NT,"C14,C15",2,10,0.0026,0.03,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C1550.html,C1550 - JLC Preferred (no fee)
 RFECA3216060A1T,RFECA3216060A1T,ANT1,1,5,0.0472,0.24,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C127620.html,C127620 - JLC Extended
-Q13FC13500004,Q13FC13500004,Y2,1,5,0.1496,0.75,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C32346.html,C32346 - JLC Basic
+SF32WK32768D31T002,SF32WK32768D31T002,Y2,1,5,0.1664,0.83,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C271654.html,C271654 - JLC Extended
 18p,0402CG180J500NT,"C19,C22",2,10,0.0018,0.02,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C1549.html,C1549 - JLC Basic
 CAP1203-1-AC3-TR,CAP1203-1-AC3-TR,U5,1,5,1.7276,8.64,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C2652075.html,C2652075 - JLC Extended
 100k,0402WGF1003TCE,"R15,R8,R9",3,15,0.0010,0.01,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C25741.html,C25741 - JLC Basic
@@ -26,11 +26,11 @@ AO3401A,AO3401A,Q1,1,5,0.0792,0.40,JLCPCB/LCSC (assembled by JLC),https://www.lc
 XL-1615RGBC-2812B,XL-1615RGBC-2812B,"F1,F2,F3,F4,F5,F6,F7,F8",8,40,0.0591,2.36,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C5349954.html,C5349954 - JLC Extended
 PCB fabrication,"4-layer, 0.8 mm, 30 mm round, 5 pcs",,1,1,8.00,8.00,JLCPCB,https://jlcpcb.com/quote,ESTIMATE - replace with your JLC quote
 PCBA setup + stencil,"Standard PCBA, both sides",,1,1,40.00,40.00,JLCPCB,https://jlcpcb.com/quote,ESTIMATE - replace with your JLC quote
-Extended part loading fee,8 extended parts x $3,,8,8,3.00,24.00,JLCPCB,https://jlcpcb.com/quote,ESTIMATE - replace with your JLC quote
+Extended part loading fee,9 extended parts x $3,,9,9,3.00,27.00,JLCPCB,https://jlcpcb.com/quote,ESTIMATE - replace with your JLC quote
 LiPo battery,3.7 V ~100-150 mAh pouch cell (e.g. 401230),BAT_P/BAT_N,1,5,0.00,0.00,TODO,TODO product link,TODO price/link
 Copper foil tape,Touch electrode on case lid,TP_TOUCH,1,1,0.00,0.00,TODO,TODO product link,TODO price/link
 Wire,Thin wire pad -> foil,,1,1,0.00,0.00,TODO,TODO product link,"TODO or ""already own"""
 3D-printed case,"PLA/PETG, pro-rated filament",,1,5,0.00,0.00,Printing Legion,TODO,TODO material cost
 Watch strap,20 mm strap,,1,5,0.00,0.00,TODO,TODO product link,TODO price/link
 Shipping,JLCPCB shipping,,1,1,0.00,0.00,JLCPCB,https://jlcpcb.com/quote,TODO - from your JLC quote
-Total including shipping,,,,,,98.78,,,Update after filling TODO rows
+Total including shipping,,,,,,101.86,,,Update after filling TODO rows

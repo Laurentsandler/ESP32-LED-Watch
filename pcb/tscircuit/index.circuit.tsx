@@ -6,7 +6,7 @@ import { A_40MHZ_2016_9PF_10PPM as XTAL } from "./imports/A_40MHZ_2016_9PF_10PPM
 import { RFECA3216060A1T as ANT } from "./imports/RFECA3216060A1T"
 import { AO3401A } from "./imports/AO3401A"
 import { A_2N7002 } from "./imports/A_2N7002"
-import { Q13FC13500004 as XTAL32K } from "./imports/Q13FC13500004"
+import { SF32WK32768D31T002 as XTAL32K } from "./imports/SF32WK32768D31T002"
 import { CAP1203_1_AC3_TR as CAP1203 } from "./imports/CAP1203_1_AC3_TR"
 import { TYPE_C_16PIN_2MD_073_ as USBC } from "./imports/TYPE_C_16PIN_2MD_073_"
 
@@ -188,15 +188,16 @@ export default () => (
       schX={-1.5} schY={-2.1} schRotation={270} schSectionName="MCU" connections={{ pin1: "net.ANT_TUNE", pin2: "net.GND" }} />
 
     {/* ---------------- 32.768 kHz crystal for the ESP32 RTC (deep-sleep timekeeping, CONFIG_RTC_CLK_SRC_EXT_CRYS) ----------------
-        Q13FC13500004: +-20 ppm, CL 12.5 pF, ESR 70k (Espressif limit 70k) -> 2 x 18 pF load caps. */}
+        SF32WK32768D31T002 (C271654): +-20 ppm, CL 12.5 pF, ESR 70k (Espressif limit 70k) -> 2 x 18 pF load caps. */}
     <XTAL32K name="Y2" loadCapacitance="12.5pF" {...B} pcbX={0.08} pcbY={7.7} pcbRotation={270} schX={-4} schY={7.3} schSectionName="MCU"
       />
     <trace from=".Y2 > .pin1" to="net.X32K_N" maxViaCount={2} maxLength={12} />
     <trace from=".Y2 > .pin2" to="net.X32K_P" maxViaCount={2} maxLength={12} />
     <trace from=".U1 > .XTAL_32K_N" to="net.X32K_N" />
-    <trace from=".U1 > .XTAL_32K_P" to="net.X32K_P" />
+    {/* hand-routed down the left side of Y2 (points in U1's rotated frame: local = (boardY - 2.5, -boardX)) */}
+    <trace from=".U1 > .XTAL_32K_P" to=".Y2 > .pin2" pcbPath={[{ x: 3.1, y: 0.25 }, { x: 3.1, y: 0.55 }, { x: 3.7, y: 1.15 }, { x: 6.36, y: 1.15 }]} />
     <Cap name="C19" c="18pF" x={-0.5} y={10.4} rot={0} a="net.X32K_P" sx={-5.5} sy={7} sec="MCU" />
-    <Cap name="C22" c="18pF" x={1.75} y={6.7} rot={90} a="net.X32K_N" sx={-2.5} sy={7} sec="MCU" />
+    <Cap name="C22" c="18pF" x={2.2} y={6.54} rot={180} a="net.X32K_N" sx={-2.5} sy={7} sec="MCU" />
 
     {/* ---------------- Capacitive touch: Microchip CAP1203 on the shared I2C bus (addr 0x28, RTC is 0x51) ----------------
         Fully configurable from the ESP32: raw delta counts, sensitivity/gain, thresholds, calibration, averaging,
