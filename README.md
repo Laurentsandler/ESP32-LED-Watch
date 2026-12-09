@@ -2,7 +2,7 @@
 
 A tiny, ultra-low-power watch: a **30 mm round PCB** with **8 individually addressable RGB LEDs** on the front that show the time like clock hands, a **±2.5 ppm temperature-compensated RTC** so it keeps accurate time with Wi-Fi off, a **capacitive touch** button through the plastic case, and **USB-C** charging + flashing.
 
-[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/<OWNER>/<REPOSITORY>/tree/main/pcb/kicad)
+[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/Laurentsandler/ESP32-LED-Watch/tree/main/pcb/kicad)
 
 <!-- TODO: hero photo / render of the finished watch -->
 ![Watch render](images/render_full.png)
