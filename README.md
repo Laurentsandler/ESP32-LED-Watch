@@ -113,7 +113,7 @@ Prices: JLCPCB/LCSC unit prices for 5 boards. Rows marked TODO/ESTIMATE must be 
 | XL-1615RGBC-2812B | XL-1615RGBC-2812B | F1,F2,F3,F4,F5,F6,F7,F8 | 8 | 0.0591 | 2.36 | [link](https://www.lcsc.com/product-detail/C5349954.html) |
 | PCB fabrication | 4-layer, 0.8 mm, 30 mm round, 5 pcs |  | 1 | 8.00 | 8.00 | [link](https://jlcpcb.com/quote) |
 | PCBA setup + stencil | Standard PCBA, both sides |  | 1 | 40.00 | 40.00 | [link](https://jlcpcb.com/quote) |
-| Extended part loading fee | 9 extended parts x $3 |  | 8 | 3.00 | 24.00 | [link](https://jlcpcb.com/quote) |
+| Extended part loading fee | 9 extended parts x $3 |  | 9 | 3.00 | 27.00 | [link](https://jlcpcb.com/quote) |
 | LiPo battery | 3.7 V ~100-150 mAh pouch cell (e.g. 401230) | BAT_P/BAT_N | 1 | 0.00 | 0.00 | TODO product link |
 | Copper foil tape | Touch electrode on case lid | TP_TOUCH | 1 | 0.00 | 0.00 | TODO product link |
 | Wire | Thin wire pad -> foil |  | 1 | 0.00 | 0.00 | TODO product link |
