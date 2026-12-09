@@ -1,7 +1,7 @@
 ---
 title: "ESP32 LED Watch"
 github: "https://github.com/Laurentsandler/ESP32-LED-Watch"
-description: "A 30 mm ultra-low-power watch with 8 RGB LEDs as clock hands, a ±2.5 ppm TCXO RTC, capacitive touch and USB-C."
+description: "A 30 mm ultra-low-power watch with 8 RGB LEDs as clock hands, crystal-clocked RTC, capacitive touch and USB-C."
 created_at: "2026-12-08"
 total_time: "TODO h"
 ---
