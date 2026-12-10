@@ -1,143 +1,110 @@
 ---
-title: "ESP32 LED Watch"
-github: "https://github.com/Laurentsandler/ESP32-LED-Watch"
-description: "A 30 mm ultra-low-power watch with 8 RGB LEDs as clock hands, crystal-clocked RTC, capacitive touch and USB-C."
-created_at: "2026-12-08"
-total_time: "TODO h"
+title: "Light watch"
+github: "https://github.com/Laurentsandler/ESP32-LED-Watch/tree/main"
+description: "An aesthetically pleasing watch that displays time using lights."
+created_at: "2026-12-09"
+total_time: "32h"
 ---
 
-<!--
-HOW TO USE
-- Keep every entry under 5 h. Split long sessions.
-- Every entry needs at least one image (images/journal/...).
-- Write your thoughts, failures and dead ends, not just "I did X".
-- Fill every TODO, then update total_time above.
-- Blank template is at the bottom.
--->
+# December 9, 2026: Brainstormed
 
-## December 8, 2026: Picking parts for the smallest, lowest-power watch possible
+I got this idea for a watch that displays the hour with 8 lights in a circle under some plastic, with a capacitive button underneath to switch between hours mins and seconds. 
 
-**Goal:** a watch PCB as small and thin as possible, assembled cheaply by JLCPCB.
+I had chatgpt generate a render based on a 3d model i made:
 
-- Compared ESP32 variants for deep-sleep current → chose the **ESP32-C3FH4** (flash in package = no external flash chip, native USB = no USB-UART chip).
-- LEDs: picked **XL-1615RGBC-2812B**, 1.6 × 1.5 × 0.6 mm addressable RGB, much thinner than WS2812B-2020.
-- Charger **TP4054**, LDO **RT9080** (only 2 µA quiescent).
-- Added a P-MOSFET high-side switch so the LEDs draw **0 µA** when off (otherwise each idle LED leaks ~0.35 mA... ×8!).
-- TODO: your thoughts / what surprised you
+My 3d model:
 
-![Parts research](images/journal/TODO_parts.png)
+![](https://fabricate.hackclub-assets.com/d7da02308015d344acb3c27cace1de00225d77d205a001976db44806d21356d9/image-png/Screenshot%202026-12-09%20at%208.13.17%E2%80%AFPM.png)
+![](https://fabricate.hackclub-assets.com/21ec9bac671c1a41a0cb0de4422e646133353c01fd03b08f0338de1c329f1805/image-png/Screenshot%202026-12-09%20at%208.13.28%E2%80%AFPM.png)
 
-**Total time spent: TODO h**
+chatgpt render:
+![](https://fabricate.hackclub-assets.com/4351da0db7d21964c0f1a210b35b0029dec5692daebf6d6bb5b33fe31fefa20a/image-png/image.png)
 
-## December 8, 2026: First board layout + autorouting
+**Total time spent: 3h**
 
-- Set up the PCB project, imported every part footprint from JLCPCB, drew a 30 mm round outline.
-- First version had LEDs on **both** sides and pogo pads; fought courtyard overlaps for a while.
-- TODO: what was hard / what you learned about placement
+# December 9, 2026: Started on the pcb schematic
 
-![First layout](images/journal/TODO_first_layout.png)
+I started working on the schematic for the watch. I based it off an ESP32 C3 and because this was a watch I added two separate clock modules, or quartz timing modules: one for the ESP32 and one low-power one that keeps the time.
 
-**Total time spent: TODO h**
+When the watch is in low-power mode I also added some battery management electronics 
 
-## December 8, 2026: Following Espressif's reference design
+This took quite a bit of time as I needed to research how to use every single component. 
 
-- Went through the ESP32-C3 hardware design guidelines:
-  - CLC antenna match (1.2 pF / 2 nH / 1.2 pF)
-  - 24 nH on XTAL_P
-  - 2 nH + 1 µF on the PA supply
-  - 22 Ω USB series resistors
-- Removed the button (USB auto-download works), moved LEDs to the front only, made the battery pads big and at the edge.
-- Checked **every part's stock** on JLCPCB. Switched the crystal because the first one had only 197 left.
-- TODO: thoughts
+![](https://fabricate.hackclub-assets.com/198dbc5d52a4b2188531d1c4ad807ea5a9b936c5974f18d3cc9544d98f9c17a8/image-png/image.png)
 
-![Reference-design changes](images/journal/TODO_ref_design.png)
+**Total time spent: 6h**
 
-**Total time spent: TODO h**
+# December 9, 2026: Finished the schematic
 
-## December 8, 2026: USB-C, precise RTC and a touch pad
+I finished the schematic, adding all of the lights and their supporting capacitors, as well as adding the touch chip responsible for sensing the capacitive touch of foil that will be pressed on the top of the watch. Then I generally cleaned up the schematic as well. 
 
-- Added USB-C, which needed a **flat edge** on the round board so the plug fits.
-- Wanted accurate time without Wi-Fi → **RV-3032-C7 TCXO RTC** (±2.5 ppm ≈ 1 min/year), whose 32 kHz output clocks the ESP32 RTC.
-- Tried a huge circular touch pad on the front → routing exploded (504 DRC errors) → went **4-layer**.
-- TODO: your failures / rabbit holes here
+![](https://fabricate.hackclub-assets.com/dd5d38ab037892057e6c66e75dd2700d2342fc7859d49f09f1690bfd899077f1/image-png/image.png)
 
-![USB-C + RTC](images/journal/TODO_usbc_rtc.png)
+**Total time spent: 5h**
 
-**Total time spent: TODO h**
+# December 9, 2026: Started on the pcb
 
-## December 9, 2026: Smaller touch pad, cheaper USB-C, antenna clearance, LED clock layout
+Using Expressive's documentation, I started to lay out all the components I needed, including the antenna, and I placed some battery pads to charge the battery. I also placed test points in case I need to test the circuit. The following is the bottom side and it has the USB-C connector and most of the components:
 
-- Replaced the big pad with a 2 × 2 mm pad + wire to a foil electrode in the case.
-- Cheaper USB-C ($0.075 vs $0.187).
-- Read the Walsin antenna datasheet → added an 8 × 3 mm keep-out on **all** layers (the inner ground plane was under it before!).
-- LEDs re-laid as a clock: 12/3/6/9 + diagonals; moved the antenna to ~11 o'clock.
+![](https://fabricate.hackclub-assets.com/a44c6a2736f888102182fcfe6d20f9087e65a658f641734752a85cc19e097293/image-png/image.png)
 
-![LED clock layout](images/pcb.png)
+And then next is the top side, which contains a pad for me to solder on a wire going to foil underneath the plastic casing for the capacitive touchpad. This also has all of the eight lines arranged in a circle with their respective capacitors:
 
-**Total time spent: TODO h**
+![](https://fabricate.hackclub-assets.com/c6b4b7ca3c5fe4b09351d948a5f5da61817c9d49b1f739fd7742054c87a5f762/image-png/image.png)
 
-## December 9, 2026: Export pain (KiCad → EasyEDA) and JLCPCB order files
+**Total time spent: 5h 30m**
 
-- The KiCad 9 file wouldn't import into EasyEDA ("encoding-error").
-  - Not the Ω characters: the real problem was zones with dozens of polygons + thousands of fill triangles.
-  - Wrote cleaned KiCad 9 / 5 / 4 versions.
-- Found the KiCad export had **no solder paste** on SMD pads!
-- Made JLCPCB BOM + CPL; had to fix the antenna rotation in the JLC preview.
-- TODO: thoughts
+# December 9, 2026: Routed PCB
 
-![JLC preview](images/journal/TODO_jlc_preview.png)
+I started to route the PCB. I chose four layers. I initially tried with just two layers but because I had those antenna traces that needed to be on one singular layer, it got way too crowded and difficult. I had to switch to four layers. This also helped me be a bit more organized and it helped me keep my trace at a reasonable width to carry power and data as well:
 
-**Total time spent: TODO h**
+Top layer:
+![](https://fabricate.hackclub-assets.com/35e76bd580970102b2247ee9704d35630aac1415c06245a9c3a775d7ac9a5456/image-png/Screenshot%202026-12-09%20at%209.27.24%E2%80%AFPM.png)
 
-## December 9, 2026: Configurable touch (CAP1203) + firmware
+Bottom layer:
+![](https://fabricate.hackclub-assets.com/3bdd58b6d432f87ac3d1ac062916a7f9e583d9cebc1c9c9c9c7c3ea0f4cc9cdf/image-png/image.png)
 
-- ESP32-C3 has no touch peripheral, and the TTP233H only gives on/off.
-  - Switched to **CAP1203** on the shared I²C bus: raw counts, sensitivity and threshold all set from firmware.
-- Wrote the firmware (now an Arduino sketch):
-  - wake on touch
-  - read the RTC
-  - hour/minute "hands" on the LED ring
-  - battery ring while charging
-  - deep sleep
-- TODO: thoughts
+Inner 1:
+![](https://fabricate.hackclub-assets.com/60aeb9831897a511d4b9439bbb83bb478f7755f3d3d5952cb6669c10aa1616b8/image-png/Screenshot%202026-12-09%20at%209.27.58%E2%80%AFPM.png)
 
-![3D view](images/pcb_3d.png)
+Inner 2:
+![](https://fabricate.hackclub-assets.com/aa5a9ff0d0ecf3c36ed5f44f6d2c465ba9f2a5f3a060f672149814ac5d1e7010/image-png/Screenshot%202026-12-09%20at%209.28.16%E2%80%AFPM.png)
 
-**Total time spent: TODO h**
+**Total time spent: 4h 30m**
 
-## December 9, 2026: Cost optimization
+# December 10, 2026: Wrote the firmware
 
-- **Swapped the TCXO RTC for a plain crystal.** The RV-3032 ($3.65 + extended fee) became a 32.768 kHz crystal (Q13FC13500004, JLC Basic) on the ESP32's 32K pins. Accuracy goes from ±2.5 ppm to ±20 ppm, but it's a ~$7 saving per board in parts and fees.
-- **Cut extended parts from 12 to 8.**
-  - 24 nH crystal inductor → 0 Ω (Espressif allows it)
-  - 1.2 pF → 1.0 pF (JLC Preferred)
-  - TP4054 → TP4054-42-SOT25R (Preferred, same pinout)
-  - RT9080 → AP2112K-3.3(MS) (cheaper, same 2 µA / 600 mA, same pinout)
-  - Looked for Basic/Preferred USB-C, 40 MHz crystals and LDOs: none exist that keep the same function.
-- **Tried 2 layers and failed.** The crystal traces are forced to 0 vias, and the dense 2-layer board couldn't route them, even with hand-routed traces. Reverted to 4 layers (the price difference for a 30 mm board is small).
-- **Via size.** Found JLC charges extra for 0.2 mm holes with pads < 0.45 mm → set vias to 0.45/0.2 mm.
-- TODO: thoughts
+I wrote the firmware and I configured it so that on first wake it connects to your predetermined Wi-Fi and it gets the synced NTP time. Then it disconnects from the Wi-Fi and it uses the internal clock to keep the time while the ESP32 is in low-power mode.
 
-![Cost-optimized board](images/pcb.png)
+When you press the capacitive touch button (which you might have to configure in the settings for your specific plastic and dimensions), it wakes the ESP32 and it shows the hour. When you press the button again it shows the minutes and then when you press it again it shows the seconds. Pressing it one final time turns it off and goes back to this deep sleep, still keeping track of the time using the internal quartz clock.
 
-**Total time spent: TODO h**
+![](https://fabricate.hackclub-assets.com/dd1a535914df086d08fc918596857e02c738cf13634ed7c01d8565b54754bc08/image-png/image.png)
 
-## TODO date: Case CAD
+**Total time spent: 2h 30m**
 
-- TODO: case design in Fusion/Onshape, strap mount, battery pocket, foil electrode spot, USB-C cutout
+# December 10, 2026: Designed case
 
-![Case CAD](images/journal/TODO_case.png)
+I designed the case in Onshape based on my previous mockup. I adjusted it to fit the board. I adjusted the design to fit my board with the cutout for a USB-C port and separators between the LEDs in the case and the capacitive touchler (to make sure that the light does not bleed through).
 
-**Total time spent: TODO h**
+I made sure it stays in the correct place and doesn't rotate because I added that little edge at the bottom, which helps keep it upright inside the case. Then I added about 5.2 mm of space to attach this battery I found and I modeled it after this cheap AliExpress watchband, which I already had on hand:
 
-<!-- ================= BLANK TEMPLATE (copy below) =================
+![](https://fabricate.hackclub-assets.com/bb9b0ca93f03984058d17235cc5fea06a3a1d31eac6f18eef4c1fa2fa4b9d546/image-png/image.png)
 
-## Month DD, YYYY: <title>
+![](https://fabricate.hackclub-assets.com/71bc366040b459aec3cc8d77278fa807be154916325e1596d77b28924a79d265/image-png/Screenshot%202026-12-10%20at%208.49.28%E2%80%AFPM.png)
 
-<What you did, why, what went wrong, what you learned. Mention datasheets/quirks.>
+chosen battery:
+![](https://fabricate.hackclub-assets.com/965604e4118da6ce485aeec9ec1be51d09bcacf744c9d8c5d646821a0494e08e/image-png/image.png)
+The 501220 LiPo (12 × 20 × 5 mm, 80 mAh) is about the largest standard cell that fits on the back of the PCB without covering the USB-C connector. It sits flat, stays inside the round edge, and leaves the solder pads and antenna clear. Because the watch sleeps at only microamps, it should last an estimated 2.5–3.5 weeks at about 50 time checks a day. It's also cheap (about €9 for 2) and its leads solder straight to the battery pads.
 
-![description](images/journal/<file>.png)
+band:
+![](https://fabricate.hackclub-assets.com/bbf47275315258342bd597e6fbe96e557fc62ad252f6cd597509fb8134ec35de/image-png/image.png)
 
-**Total time spent: Xh**
+**Total time spent: 2h**
 
-================================================================= -->
+# December 10, 2026: Created the GitHub repo. 
+
+I created the GitHub repo and wrote all of the documentation for it. I uploaded all the CAD, firmware, images, and PCB files, as well as the journal, readmes, etc. I added my watch render and this took quite some time. 
+
+![](https://fabricate.hackclub-assets.com/8df77d6a5c39f87638c08a479428781de98820daefc9003eabf126854d126377/image-png/image.png)
+
+**Total time spent: 3h 30m**
