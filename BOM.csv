@@ -1,4 +1,4 @@
-Item,MPN,Designators,Qty per board,Qty ordered (2 assembled boards),Unit price (USD),Total (USD),Vendor,Link,Notes
+Item,MPN,Designators,Qty per board,Qty ordered (2 assembled boards),Unit price (USD),Line total (USD),Vendor,Link,Notes
 TYPE-C 16PIN 2MD(073),TYPE-C 16PIN 2MD(073),J1,1,2,0.0751,incl. in JLC order,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C2765186.html,C2765186 - JLC Extended (unit price for reference)
 5.1k,0402WGF5101TCE,"R12,R13",2,4,0.0008,incl. in JLC order,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C25905.html,C25905 - JLC Basic (unit price for reference)
 TP4054-42-SOT25R,TP4054-42-SOT25R,U2,1,2,0.1321,incl. in JLC order,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C32574.html,C32574 - JLC Preferred (no fee) (unit price for reference)
@@ -29,4 +29,5 @@ Watch strap,20 mm nylon loop band,,1,2,1.10,2.20,AliExpress,https://fr.aliexpres
 JLCPCB order,5x 4-layer 0.8 mm PCBs + PCBA of 2 boards (both sides) + all SMD parts above,,1,1,131.83,131.83,JLCPCB,https://jlcpcb.com/quote,Merchandise total from actual JLC quote
 Shipping,JLCPCB shipping,,1,1,11.75,11.75,JLCPCB,https://jlcpcb.com/quote,From JLC quote
 Customs duties & taxes,Import duties/VAT on JLC order,,1,1,39.57,39.57,JLCPCB,https://jlcpcb.com/quote,From JLC quote
-Total including shipping,,,,,,196.24,,,"Includes JLC order, shipping and customs; TODO rows still at 0"
+JLCPCB order total (PCB + assembly + parts + shipping + customs),,,,,,183.15,JLCPCB,,Subtotal of the 3 rows above
+Total including shipping,,,,,,196.24,,,Everything: JLC order + shipping + customs + LiPo battery + watch strap

@@ -89,7 +89,7 @@ images/                  screenshots + journal images
 ## Bill of Materials
 Prices: the JLCPCB order (5 PCBs, 2 assembled boards, all SMD parts) is the actual quote: $131.83 + $11.75 shipping + $39.57 customs. Component unit prices are listed for reference only (included in the JLC order). EUR items converted at ~1.10 USD/EUR. Full CSV: [BOM.csv](BOM.csv)
 
-| Item | MPN | Designators | Qty/board | Unit (USD) | Total x2 (USD) | Link |
+| Item | MPN | Designators | Qty/board | Unit (USD) | Line total (USD) | Link |
 |---|---|---|---|---|---|---|
 | TYPE-C 16PIN 2MD(073) | TYPE-C 16PIN 2MD(073) | J1 | 1 | 0.0751 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C2765186.html) |
 | 5.1k | 0402WGF5101TCE | R12,R13 | 2 | 0.0008 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C25905.html) |
@@ -121,4 +121,5 @@ Prices: the JLCPCB order (5 PCBs, 2 assembled boards, all SMD parts) is the actu
 | JLCPCB order | 5x 4-layer 0.8 mm PCBs + PCBA of 2 boards (both sides) + all SMD parts above |  | 1 | 131.83 | 131.83 | [link](https://jlcpcb.com/quote) |
 | Shipping | JLCPCB shipping |  | 1 | 11.75 | 11.75 | [link](https://jlcpcb.com/quote) |
 | Customs duties & taxes | Import duties/VAT on JLC order |  | 1 | 39.57 | 39.57 | [link](https://jlcpcb.com/quote) |
-| **Total including shipping** | | | | | **196.24** | |
+| **JLCPCB order total** (PCB + assembly + parts + shipping + customs) | | | | | **183.15** | |
+| **Total including shipping** (JLC order + LiPo battery + watch strap) | | | | | **196.24** | |
