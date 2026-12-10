@@ -87,39 +87,38 @@ images/                  screenshots + journal images
 - Timekeeping is ±20 ppm (~10 min/year); after a full battery disconnect the time resets to the firmware build time.
 
 ## Bill of Materials
-Prices: for 2 assembled boards (5 PCBs fabricated, JLC minimum); JLC may round small parts up to its minimum order quantity; EUR items converted at ~1.10 USD/EUR. Rows marked TODO/ESTIMATE must be filled from your own quote. Full CSV: [BOM.csv](BOM.csv)
+Prices: the JLCPCB order (5 PCBs, 2 assembled boards, all SMD parts) is the actual quote: $131.83 + $11.75 shipping + $39.57 customs. Component unit prices are listed for reference only (included in the JLC order). EUR items converted at ~1.10 USD/EUR. Full CSV: [BOM.csv](BOM.csv)
 
 | Item | MPN | Designators | Qty/board | Unit (USD) | Total x2 (USD) | Link |
 |---|---|---|---|---|---|---|
-| TYPE-C 16PIN 2MD(073) | TYPE-C 16PIN 2MD(073) | J1 | 1 | 0.0751 | 0.15 | [link](https://www.lcsc.com/product-detail/C2765186.html) |
-| 5.1k | 0402WGF5101TCE | R12,R13 | 2 | 0.0008 | 0.00 | [link](https://www.lcsc.com/product-detail/C25905.html) |
-| TP4054-42-SOT25R | TP4054-42-SOT25R | U2 | 1 | 0.1321 | 0.26 | [link](https://www.lcsc.com/product-detail/C32574.html) |
-| 1u | CL05A105KA5NQNC | C1,C3,C7,C18,C10,C11 | 6 | 0.0053 | 0.06 | [link](https://www.lcsc.com/product-detail/C52923.html) |
-| 10u | CL05A106MQ5NUNC | C2,C4,C6,C16 | 4 | 0.0190 | 0.15 | [link](https://www.lcsc.com/product-detail/C15525.html) |
-| 10k | 0402WGF1002TCE | R1,R4,R5,R6,R7 | 5 | 0.0010 | 0.01 | [link](https://www.lcsc.com/product-detail/C25744.html) |
-| AP2112K-3.3TRG1(MS) | AP2112K-3.3TRG1(MS) | U3 | 1 | 0.0796 | 0.16 | [link](https://www.lcsc.com/product-detail/C22365427.html) |
-| 1M | 0402WGF1004TCE | R2,R3 | 2 | 0.0010 | 0.00 | [link](https://www.lcsc.com/product-detail/C26083.html) |
-| 100n | CL05B104KO5NNNC | C5,C8,C9,C20,CF1,CF2,CF3,CF4,CF5,CF6,CF7,CF8 | 12 | 0.0021 | 0.05 | [link](https://www.lcsc.com/product-detail/C1525.html) |
-| 22 | 0402WGF220JTCE | R10,R11 | 2 | 0.0010 | 0.00 | [link](https://www.lcsc.com/product-detail/C25092.html) |
-| ESP32-C3FH4 | ESP32-C3FH4 | U1 | 1 | 2.1906 | 4.38 | [link](https://www.lcsc.com/product-detail/C2858491.html) |
-| 10n | CL05B103KB5NNNC | C17 | 1 | 0.0038 | 0.01 | [link](https://www.lcsc.com/product-detail/C15195.html) |
-| 2n | LQG15HS2N0S02D | L2,L1 | 2 | 0.0218 | 0.09 | [link](https://www.lcsc.com/product-detail/C18216.html) |
-| 40MHZ/2016/9PF/10PPM | 40MHZ/2016/9PF/10PPM | Y1 | 1 | 0.1722 | 0.34 | [link](https://www.lcsc.com/product-detail/C47089358.html) |
-| 0 | 0402WGF0000TCE | R16 | 1 | 0.0012 | 0.00 | [link](https://www.lcsc.com/product-detail/C17168.html) |
-| 12p | 0402CG120J500NT | C12,C13 | 2 | 0.0019 | 0.01 | [link](https://www.lcsc.com/product-detail/C1547.html) |
-| 1p | 0402CG1R0C500NT | C14,C15 | 2 | 0.0026 | 0.01 | [link](https://www.lcsc.com/product-detail/C1550.html) |
-| RFECA3216060A1T | RFECA3216060A1T | ANT1 | 1 | 0.0472 | 0.09 | [link](https://www.lcsc.com/product-detail/C127620.html) |
-| SF32WK32768D31T002 | SF32WK32768D31T002 | Y2 | 1 | 0.1664 | 0.33 | [link](https://www.lcsc.com/product-detail/C271654.html) |
-| 18p | 0402CG180J500NT | C19,C22 | 2 | 0.0018 | 0.01 | [link](https://www.lcsc.com/product-detail/C1549.html) |
-| CAP1203-1-AC3-TR | CAP1203-1-AC3-TR | U5 | 1 | 1.7276 | 3.46 | [link](https://www.lcsc.com/product-detail/C2652075.html) |
-| 100k | 0402WGF1003TCE | R15,R8,R9 | 3 | 0.0010 | 0.01 | [link](https://www.lcsc.com/product-detail/C25741.html) |
-| AO3401A | AO3401A | Q1 | 1 | 0.0792 | 0.16 | [link](https://www.lcsc.com/product-detail/C15127.html) |
-| 2N7002 | 2N7002 | Q2 | 1 | 0.0151 | 0.03 | [link](https://www.lcsc.com/product-detail/C8545.html) |
-| XL-1615RGBC-2812B | XL-1615RGBC-2812B | F1,F2,F3,F4,F5,F6,F7,F8 | 8 | 0.0591 | 0.95 | [link](https://www.lcsc.com/product-detail/C5349954.html) |
-| PCB fabrication | 4-layer, 0.8 mm, 30 mm round, 5 pcs fabricated (JLC minimum) |  | 1 | 8.00 | 8.00 | [link](https://jlcpcb.com/quote) |
-| PCBA setup + stencil | Standard PCBA, both sides, 2 boards assembled |  | 1 | 40.00 | 40.00 | [link](https://jlcpcb.com/quote) |
-| Extended part loading fee | 9 extended parts x $3 |  | 9 | 3.00 | 27.00 | [link](https://jlcpcb.com/quote) |
+| TYPE-C 16PIN 2MD(073) | TYPE-C 16PIN 2MD(073) | J1 | 1 | 0.0751 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C2765186.html) |
+| 5.1k | 0402WGF5101TCE | R12,R13 | 2 | 0.0008 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C25905.html) |
+| TP4054-42-SOT25R | TP4054-42-SOT25R | U2 | 1 | 0.1321 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C32574.html) |
+| 1u | CL05A105KA5NQNC | C1,C3,C7,C18,C10,C11 | 6 | 0.0053 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C52923.html) |
+| 10u | CL05A106MQ5NUNC | C2,C4,C6,C16 | 4 | 0.0190 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C15525.html) |
+| 10k | 0402WGF1002TCE | R1,R4,R5,R6,R7 | 5 | 0.0010 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C25744.html) |
+| AP2112K-3.3TRG1(MS) | AP2112K-3.3TRG1(MS) | U3 | 1 | 0.0796 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C22365427.html) |
+| 1M | 0402WGF1004TCE | R2,R3 | 2 | 0.0010 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C26083.html) |
+| 100n | CL05B104KO5NNNC | C5,C8,C9,C20,CF1,CF2,CF3,CF4,CF5,CF6,CF7,CF8 | 12 | 0.0021 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C1525.html) |
+| 22 | 0402WGF220JTCE | R10,R11 | 2 | 0.0010 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C25092.html) |
+| ESP32-C3FH4 | ESP32-C3FH4 | U1 | 1 | 2.1906 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C2858491.html) |
+| 10n | CL05B103KB5NNNC | C17 | 1 | 0.0038 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C15195.html) |
+| 2n | LQG15HS2N0S02D | L2,L1 | 2 | 0.0218 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C18216.html) |
+| 40MHZ/2016/9PF/10PPM | 40MHZ/2016/9PF/10PPM | Y1 | 1 | 0.1722 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C47089358.html) |
+| 0 | 0402WGF0000TCE | R16 | 1 | 0.0012 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C17168.html) |
+| 12p | 0402CG120J500NT | C12,C13 | 2 | 0.0019 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C1547.html) |
+| 1p | 0402CG1R0C500NT | C14,C15 | 2 | 0.0026 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C1550.html) |
+| RFECA3216060A1T | RFECA3216060A1T | ANT1 | 1 | 0.0472 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C127620.html) |
+| SF32WK32768D31T002 | SF32WK32768D31T002 | Y2 | 1 | 0.1664 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C271654.html) |
+| 18p | 0402CG180J500NT | C19,C22 | 2 | 0.0018 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C1549.html) |
+| CAP1203-1-AC3-TR | CAP1203-1-AC3-TR | U5 | 1 | 1.7276 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C2652075.html) |
+| 100k | 0402WGF1003TCE | R15,R8,R9 | 3 | 0.0010 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C25741.html) |
+| AO3401A | AO3401A | Q1 | 1 | 0.0792 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C15127.html) |
+| 2N7002 | 2N7002 | Q2 | 1 | 0.0151 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C8545.html) |
+| XL-1615RGBC-2812B | XL-1615RGBC-2812B | F1,F2,F3,F4,F5,F6,F7,F8 | 8 | 0.0591 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C5349954.html) |
 | LiPo battery | 501220 3.7V 80mAh 12x20x5mm (2-pack, EUR 9.90) | BAT_P/BAT_N | 1 | 10.89 | 10.89 | [link](https://www.amazon.fr/dp/B0H2Y86LWW) |
 | Watch strap | 20 mm nylon loop band |  | 1 | 1.10 | 2.20 | [link](https://fr.aliexpress.com/item/1005007226582212.html) |
-| Shipping | JLCPCB shipping |  | 1 | 0.00 | 0.00 | [link](https://jlcpcb.com/quote) |
-| **Total including shipping** | | | | | **98.81** | |
+| JLCPCB order | 5x 4-layer 0.8 mm PCBs + PCBA of 2 boards (both sides) + all SMD parts above |  | 1 | 131.83 | 131.83 | [link](https://jlcpcb.com/quote) |
+| Shipping | JLCPCB shipping |  | 1 | 11.75 | 11.75 | [link](https://jlcpcb.com/quote) |
+| Customs duties & taxes | Import duties/VAT on JLC order |  | 1 | 39.57 | 39.57 | [link](https://jlcpcb.com/quote) |
+| **Total including shipping** | | | | | **196.24** | |
