@@ -121,5 +121,6 @@ Prices: the JLCPCB order (5 PCBs, 2 assembled boards, all SMD parts) is the actu
 | JLCPCB order | 5x 4-layer 0.8 mm PCBs + PCBA of 2 boards (both sides) + all SMD parts above |  | 1 | 131.83 | 131.83 | [link](https://jlcpcb.com/quote) |
 | Shipping | JLCPCB shipping |  | 1 | 11.75 | 11.75 | [link](https://jlcpcb.com/quote) |
 | Customs duties & taxes | Import duties/VAT on JLC order |  | 1 | 39.57 | 39.57 | [link](https://jlcpcb.com/quote) |
-| **JLCPCB order total** (PCB + assembly + parts + shipping + customs) | | | | | **183.15** | |
-| **Total including shipping** (JLC order + LiPo battery + watch strap) | | | | | **196.24** | |
+| **Total including shipping** | | | | | **196.24** | |
+
+JLCPCB order alone (PCB + assembly + parts + shipping + customs): $183.15.
