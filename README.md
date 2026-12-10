@@ -73,8 +73,11 @@ images/                  screenshots + journal images
 ## Building one
 1. Order `pcb/production/Watch_Gerbers.zip` at JLCPCB: **4 layers, 0.8 mm, PCBA both sides**, upload `Watch_BOM_JLCPCB.csv` + `Watch_CPL_JLCPCB.csv` and check rotations in the preview (antenna pin-1 mark away from C21).
 2. Print the case from `cad/`.
-3. Solder a LiPo cell to the **BAT_P/BAT_N** edge pads, and a thin wire from **TP_TOUCH** to a foil electrode glued inside the lid.
+3. Solder the 501220 LiPo (red → **BAT_P**, black → **BAT_N**; insulate the back with Kapton), and a thin wire from **TP_TOUCH** to a foil electrode glued inside the lid.
 4. Flash: see [firmware/README.md](firmware/README.md).
+
+## Battery
+**501220 LiPo (12 × 20 × 5 mm, 80 mAh)**: about the largest standard cell that fits flat on the back without covering the USB-C connector; it stays inside the round edge and clears the battery pads and antenna. Estimated life (not measured): ~2.5–3.5 weeks at ~50 time checks/day, ~9 days at 150/day. Always-on LEDs would last only ~2–8 h.
 
 ## Known limitations / TODO
 - Timekeeping is ±20 ppm (~10 min/year); after a full battery disconnect the time resets to the firmware build time.
@@ -82,7 +85,7 @@ images/                  screenshots + journal images
 - LEDs need ≥3.5 V; firmware disables them below ~3.45 V.
 
 ## Bill of Materials
-Prices: JLCPCB/LCSC unit prices for 5 boards. Rows marked TODO/ESTIMATE must be filled from your own quote. Full CSV: [BOM.csv](BOM.csv)
+Prices: JLCPCB/LCSC unit prices for 5 boards; EUR items converted at ~1.10 USD/EUR. Rows marked TODO/ESTIMATE must be filled from your own quote. Full CSV: [BOM.csv](BOM.csv)
 
 | Item | MPN | Designators | Qty/board | Unit (USD) | Total x5 (USD) | Link |
 |---|---|---|---|---|---|---|
@@ -114,10 +117,10 @@ Prices: JLCPCB/LCSC unit prices for 5 boards. Rows marked TODO/ESTIMATE must be 
 | PCB fabrication | 4-layer, 0.8 mm, 30 mm round, 5 pcs |  | 1 | 8.00 | 8.00 | [link](https://jlcpcb.com/quote) |
 | PCBA setup + stencil | Standard PCBA, both sides |  | 1 | 40.00 | 40.00 | [link](https://jlcpcb.com/quote) |
 | Extended part loading fee | 9 extended parts x $3 |  | 9 | 3.00 | 27.00 | [link](https://jlcpcb.com/quote) |
-| LiPo battery | 3.7 V ~100-150 mAh pouch cell (e.g. 401230) | BAT_P/BAT_N | 1 | 0.00 | 0.00 | TODO product link |
+| LiPo battery | 501220 3.7V 80mAh 12x20x5mm (2-pack) | BAT_P/BAT_N | 1 | 10.89 | 32.67 | [Amazon.fr](https://www.amazon.fr/dp/B0H2Y86LWW) |
 | Copper foil tape | Touch electrode on case lid | TP_TOUCH | 1 | 0.00 | 0.00 | TODO product link |
 | Wire | Thin wire pad -> foil |  | 1 | 0.00 | 0.00 | TODO product link |
 | 3D-printed case | PLA/PETG, pro-rated filament |  | 1 | 0.00 | 0.00 | TODO |
-| Watch strap | 20 mm strap |  | 1 | 0.00 | 0.00 | TODO product link |
+| Watch strap | 20 mm nylon loop band | | 1 | 1.10 | 5.50 | [AliExpress](https://fr.aliexpress.com/item/1005007226582212.html) |
 | Shipping | JLCPCB shipping |  | 1 | 0.00 | 0.00 | [link](https://jlcpcb.com/quote) |
-| **Total including shipping** | | | | | **101.86** | |
+| **Total including shipping** | | | | | **140.03** | |

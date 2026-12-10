@@ -27,10 +27,10 @@ XL-1615RGBC-2812B,XL-1615RGBC-2812B,"F1,F2,F3,F4,F5,F6,F7,F8",8,40,0.0591,2.36,J
 PCB fabrication,"4-layer, 0.8 mm, 30 mm round, 5 pcs",,1,1,8.00,8.00,JLCPCB,https://jlcpcb.com/quote,ESTIMATE - replace with your JLC quote
 PCBA setup + stencil,"Standard PCBA, both sides",,1,1,40.00,40.00,JLCPCB,https://jlcpcb.com/quote,ESTIMATE - replace with your JLC quote
 Extended part loading fee,9 extended parts x $3,,9,9,3.00,27.00,JLCPCB,https://jlcpcb.com/quote,ESTIMATE - replace with your JLC quote
-LiPo battery,3.7 V ~100-150 mAh pouch cell (e.g. 401230),BAT_P/BAT_N,1,5,0.00,0.00,TODO,TODO product link,TODO price/link
+LiPo battery,"501220 3.7V 80mAh 12x20x5mm (2-pack, EUR 9.90)",BAT_P/BAT_N,1,3 packs,10.89,32.67,Amazon.fr,https://www.amazon.fr/dp/B0H2Y86LWW,"EUR 9.90 per 2-pack; cut JST plug, solder to pads"
 Copper foil tape,Touch electrode on case lid,TP_TOUCH,1,1,0.00,0.00,TODO,TODO product link,TODO price/link
 Wire,Thin wire pad -> foil,,1,1,0.00,0.00,TODO,TODO product link,"TODO or ""already own"""
 3D-printed case,"PLA/PETG, pro-rated filament",,1,5,0.00,0.00,Printing Legion,TODO,TODO material cost
-Watch strap,20 mm strap,,1,5,0.00,0.00,TODO,TODO product link,TODO price/link
+Watch strap,20 mm nylon loop band,,1,5,1.10,5.50,AliExpress,https://fr.aliexpress.com/item/1005007226582212.html,EUR 1.00 each (price shown at time of writing)
 Shipping,JLCPCB shipping,,1,1,0.00,0.00,JLCPCB,https://jlcpcb.com/quote,TODO - from your JLC quote
-Total including shipping,,,,,,101.86,,,Update after filling TODO rows
+Total including shipping,,,,,,140.03,,,Update after filling TODO rows
