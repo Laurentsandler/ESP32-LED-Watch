@@ -28,9 +28,6 @@ PCB fabrication,"4-layer, 0.8 mm, 30 mm round, 5 pcs fabricated (JLC minimum)",,
 PCBA setup + stencil,"Standard PCBA, both sides, 2 boards assembled",,1,1,40.00,40.00,JLCPCB,https://jlcpcb.com/quote,ESTIMATE - replace with your JLC quote
 Extended part loading fee,9 extended parts x $3,,9,9,3.00,27.00,JLCPCB,https://jlcpcb.com/quote,ESTIMATE - replace with your JLC quote
 LiPo battery,"501220 3.7V 80mAh 12x20x5mm (2-pack, EUR 9.90)",BAT_P/BAT_N,1,1 pack,10.89,10.89,Amazon.fr,https://www.amazon.fr/dp/B0H2Y86LWW,"EUR 9.90 per 2-pack; cut JST plug, solder to pads"
-Copper foil tape,Touch electrode on case lid,TP_TOUCH,1,1,0.00,0.00,TODO,TODO product link,TODO price/link
-Wire,Thin wire pad -> foil,,1,1,0.00,0.00,TODO,TODO product link,"TODO or ""already own"""
-3D-printed case,"PLA/PETG, pro-rated filament",,1,2,0.00,0.00,Printing Legion,TODO,TODO material cost
 Watch strap,20 mm nylon loop band,,1,2,1.10,2.20,AliExpress,https://fr.aliexpress.com/item/1005007226582212.html,EUR 1.00 each (price shown at time of writing)
 Shipping,JLCPCB shipping,,1,1,0.00,0.00,JLCPCB,https://jlcpcb.com/quote,TODO - from your JLC quote
 Total including shipping,,,,,,98.81,,,Update after filling TODO rows
