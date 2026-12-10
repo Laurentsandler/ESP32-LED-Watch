@@ -4,12 +4,13 @@ A tiny, ultra-low-power watch: a **30 mm round PCB** with **8 individually addre
 
 [![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/Laurentsandler/ESP32-LED-Watch/tree/main/pcb/kicad)
 
-<!-- TODO: hero photo / render of the finished watch -->
-![Watch render](images/render_full.png)
+Watch Render
+<img width="1235" height="1274" alt="image" src="https://github.com/user-attachments/assets/aed21e19-3acb-4815-a846-4784bdf97dfe" />
+Disclaimer: Render is AI Generated from a real 3d model.
+
 
 ## Why I made it
-<!-- TODO: 2-3 sentences in your own words: what inspired you, what you wanted to learn -->
-_TODO_
+I wanted a watch that looked beautiful and served one purpose and didn't take time away from my day like my Apple Watch, as well as being aesthetically pleasing. 
 
 ## Features
 - **ESP32-C3FH4** (RISC-V, Wi-Fi + BLE, 4 MB flash in package) – ~5 µA deep sleep
@@ -25,7 +26,7 @@ _TODO_
 | Side | Contents |
 |---|---|
 | Front (top) | 8 RGB LEDs + decoupling, 2×2 mm touch-wire pad, ground pour |
-| Back (bottom) | ESP32-C3, 40 MHz + 32.768 kHz crystals, chip antenna (~11 o'clock, keep-out on all layers), touch IC, charger, LDO, LED switch, USB-C, battery pads |
+| Back (bottom) | ESP32-C3, 40 MHz + 32.768 kHz crystals, chip antenna, touch IC, charger, LDO, LED switch, USB-C, battery pads |
 
 Touch the case → CAP1203 pulls GPIO3 low → ESP32 wakes, reads its RTC, shows hour (orange) and minute (blue) for 4 s, then deep-sleeps again.
 
@@ -54,8 +55,12 @@ Top / bottom: [pcb_top.svg](images/pcb_top.svg) · [pcb_bottom.svg](images/pcb_b
 ![Schematic](images/schematic.png)
 
 ### CAD / full assembly
-<!-- TODO: screenshot of the full CAD assembly (case + PCB + battery) -->
-![Full CAD assembly](images/cad_assembly.png)
+Full Assembly:
+<img width="470" height="391" alt="Screenshot 2026-12-10 at 9 06 55 PM" src="https://github.com/user-attachments/assets/09a73603-539e-434f-9c51-2b8534136f19" />
+
+
+[Open Onshape document](https://cad.onshape.com/documents/eb6cb77b638bc5d9bb43adea/w/9229b383c756f145ce619696/e/d88f687c5e4f411175239b0d?renderMode=0\&uiState=6b1b05ebd74393a1ee00eba8\&utm_source=chatgpt.com)
+
 
 ## Repository layout
 ```
@@ -73,16 +78,14 @@ images/                  screenshots + journal images
 ## Building one
 1. Order `pcb/production/Watch_Gerbers.zip` at JLCPCB: **4 layers, 0.8 mm, PCBA both sides**, upload `Watch_BOM_JLCPCB.csv` + `Watch_CPL_JLCPCB.csv` and check rotations in the preview (antenna pin-1 mark away from C21).
 2. Print the case from `cad/`.
-3. Solder the 501220 LiPo (red → **BAT_P**, black → **BAT_N**; insulate the back with Kapton), and a thin wire from **TP_TOUCH** to a foil electrode glued inside the lid.
+3. Solder the 501220 LiPo (red → **BAT_P**, black → **BAT_N**;), and a thin wire from **TP_TOUCH** to Aluminum foil glued inside the lid.
 4. Flash: see [firmware/README.md](firmware/README.md).
 
 ## Battery
-**501220 LiPo (12 × 20 × 5 mm, 80 mAh)**: about the largest standard cell that fits flat on the back without covering the USB-C connector; it stays inside the round edge and clears the battery pads and antenna. Estimated life (not measured): ~2.5–3.5 weeks at ~50 time checks/day, ~9 days at 150/day. Always-on LEDs would last only ~2–8 h.
+**501220 LiPo (12 × 20 × 5 mm, 80 mAh)**: about the largest standard cell that fits flat on the back without covering the USB-C connector; it stays inside the round edge and clears the battery pads and antenna. Estimated life (not measured): ~2.5–3.5 weeks at ~50 time checks/day, ~9 days at 150/day.
 
-## Known limitations / TODO
+## Known limitations
 - Timekeeping is ±20 ppm (~10 min/year); after a full battery disconnect the time resets to the firmware build time.
-- RF matching network (C14/L1/C15, C21) uses Espressif reference starting values – tune with a VNA in the final case for best range.
-- LEDs need ≥3.5 V; firmware disables them below ~3.45 V.
 
 ## Bill of Materials
 Prices: for 2 assembled boards (5 PCBs fabricated, JLC minimum); JLC may round small parts up to its minimum order quantity; EUR items converted at ~1.10 USD/EUR. Rows marked TODO/ESTIMATE must be filled from your own quote. Full CSV: [BOM.csv](BOM.csv)
@@ -118,9 +121,6 @@ Prices: for 2 assembled boards (5 PCBs fabricated, JLC minimum); JLC may round s
 | PCBA setup + stencil | Standard PCBA, both sides, 2 boards assembled |  | 1 | 40.00 | 40.00 | [link](https://jlcpcb.com/quote) |
 | Extended part loading fee | 9 extended parts x $3 |  | 9 | 3.00 | 27.00 | [link](https://jlcpcb.com/quote) |
 | LiPo battery | 501220 3.7V 80mAh 12x20x5mm (2-pack, EUR 9.90) | BAT_P/BAT_N | 1 | 10.89 | 10.89 | [link](https://www.amazon.fr/dp/B0H2Y86LWW) |
-| Copper foil tape | Touch electrode on case lid | TP_TOUCH | 1 | 0.00 | 0.00 | TODO product link |
-| Wire | Thin wire pad -> foil |  | 1 | 0.00 | 0.00 | TODO product link |
-| 3D-printed case | PLA/PETG, pro-rated filament |  | 1 | 0.00 | 0.00 | TODO |
 | Watch strap | 20 mm nylon loop band |  | 1 | 1.10 | 2.20 | [link](https://fr.aliexpress.com/item/1005007226582212.html) |
 | Shipping | JLCPCB shipping |  | 1 | 0.00 | 0.00 | [link](https://jlcpcb.com/quote) |
 | **Total including shipping** | | | | | **98.81** | |
