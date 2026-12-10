@@ -29,9 +29,9 @@ HOW TO USE
 
 **Total time spent: TODO h**
 
-## December 8, 2026: First tscircuit board + autorouting
+## December 8, 2026: First board layout + autorouting
 
-- Set up tscircuit, imported every part from JLCPCB, drew a 30 mm round outline.
+- Set up the PCB project, imported every part footprint from JLCPCB, drew a 30 mm round outline.
 - First version had LEDs on **both** sides and pogo pads; fought courtyard overlaps for a while.
 - TODO: what was hard / what you learned about placement
 
@@ -78,7 +78,7 @@ HOW TO USE
 
 ## December 9, 2026: Export pain (KiCad → EasyEDA) and JLCPCB order files
 
-- tscircuit's KiCad 9 file wouldn't import into EasyEDA ("encoding-error").
+- The KiCad 9 file wouldn't import into EasyEDA ("encoding-error").
   - Not the Ω characters: the real problem was zones with dozens of polygons + thousands of fill triangles.
   - Wrote cleaned KiCad 9 / 5 / 4 versions.
 - Found the KiCad export had **no solder paste** on SMD pads!
@@ -93,7 +93,7 @@ HOW TO USE
 
 - ESP32-C3 has no touch peripheral, and the TTP233H only gives on/off.
   - Switched to **CAP1203** on the shared I²C bus: raw counts, sensitivity and threshold all set from firmware.
-- Wrote ESP-IDF firmware:
+- Wrote the firmware (now an Arduino sketch):
   - wake on touch
   - read the RTC
   - hour/minute "hands" on the LED ring

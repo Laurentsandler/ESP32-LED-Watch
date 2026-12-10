@@ -67,11 +67,10 @@ Full Assembly:
 BOM.csv                  bill of materials (with links, total incl. shipping)
 JOURNAL.md               build journal
 cad/                     case CAD: .step + source (.f3d / Onshape link)   <- TODO
-pcb/tscircuit/           PCB source (tscircuit, index.circuit.tsx)
-pcb/kicad/               KiCad project (+ EasyEDA import zips)
+pcb/kicad/               KiCad project: schematic + PCB (+ EasyEDA import zips)
 pcb/production/          Gerbers, JLCPCB BOM + CPL
 pcb/3d/                  PCB STEP model (for the CAD assembly)
-firmware/                ESP-IDF firmware
+firmware/ESP32_LED_Watch/ Arduino IDE sketch (ESP32_LED_Watch.ino)
 images/                  screenshots + journal images
 ```
 
@@ -79,7 +78,7 @@ images/                  screenshots + journal images
 1. Order `pcb/production/Watch_Gerbers.zip` at JLCPCB: **4 layers, 0.8 mm, PCBA both sides**, upload `Watch_BOM_JLCPCB.csv` + `Watch_CPL_JLCPCB.csv` and check rotations in the preview (antenna pin-1 mark away from C21).
 2. Print the case from `cad/`.
 3. Solder the 501220 LiPo (red → **BAT_P**, black → **BAT_N**;), and a thin wire from **TP_TOUCH** to Aluminum foil glued inside the lid.
-4. Flash: see [firmware/README.md](firmware/README.md).
+4. Flash with the Arduino IDE: see [firmware/README.md](firmware/README.md).
 
 ## Battery
 **501220 LiPo (12 × 20 × 5 mm, 80 mAh)**: about the largest standard cell that fits flat on the back without covering the USB-C connector; it stays inside the round edge and clears the battery pads and antenna. Estimated life (not measured): ~2.5–3.5 weeks at ~50 time checks/day, ~9 days at 150/day.

@@ -78,7 +78,7 @@
   (net 39 "CHRG")
   (net 40 "V3V3")
   (footprint
-    "tscircuit:TYPE-C_16PIN_2MD_073"
+    "Watch:TYPE-C_16PIN_2MD_073"
     (layer B.Cu)
     (uuid 6d2ee4e0-1229-60e1-6e7e-595e10d9ec63)
     (at 100 108.4 0)
@@ -475,7 +475,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 751e372e-1f31-5692-4c7f-1bae47d07212)
     (at 94.3 108.4 90)
@@ -597,7 +597,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 727e4620-6820-707f-5dc2-9ade5364c53d)
     (at 105.7 108.4 90)
@@ -719,7 +719,7 @@
     )
   )
   (footprint
-    "tscircuit:test_point_smtpad_rect_w3_2_h2_4"
+    "Watch:test_point_smtpad_rect_w3_2_h2_4"
     (layer B.Cu)
     (uuid 02337764-6885-087c-2cc2-77a43df6083c)
     (at 87.98956607735327 104.97488462074617 202.49999999999997)
@@ -800,7 +800,7 @@
     )
   )
   (footprint
-    "tscircuit:test_point_smtpad_rect_w3_2_h2_4"
+    "Watch:test_point_smtpad_rect_w3_2_h2_4"
     (layer B.Cu)
     (uuid 05af615a-6509-1e86-303e-619a3a7a1e46)
     (at 112.01043392264673 95.02511537925383 22.5)
@@ -881,7 +881,7 @@
     )
   )
   (footprint
-    "tscircuit:TP4054-42-SOT25R"
+    "Watch:TP4054-42-SOT25R"
     (layer B.Cu)
     (uuid 1ff0d6e0-2a4e-ac81-34ac-82223f0a57c3)
     (at 93.4 103.45 0)
@@ -1140,7 +1140,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 61d4f980-09db-78c0-758b-eb001ec3a2c0)
     (at 90.8 104.3 90)
@@ -1271,7 +1271,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 56169486-49ae-12a6-3d45-90c630dd0ee6)
     (at 96 103.6 90)
@@ -1402,7 +1402,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 2535187c-319d-9a5c-3e06-1c3c4a6e9e1c)
     (at 93 106.8 0)
@@ -1524,7 +1524,7 @@
     )
   )
   (footprint
-    "tscircuit:AP2112K-3_3TRG1_MS"
+    "Watch:AP2112K-3_3TRG1_MS"
     (layer B.Cu)
     (uuid 1763e340-21c1-b8e1-2c1f-8e82367d6423)
     (at 107.56 96.8 0)
@@ -1745,7 +1745,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 3f19da80-54da-ecff-6a9b-ff7e7fa2ee03)
     (at 107.56 99.05 0)
@@ -1876,7 +1876,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 26233d4c-6780-1bac-5723-05f415c62794)
     (at 107.2 94.15 180)
@@ -2007,7 +2007,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 2c3a5414-3f76-1e2c-54d9-6f9416d702ac)
     (at 101 88.35 90)
@@ -2129,7 +2129,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 0c3cdd60-4d99-bbc0-7109-65e02fac8780)
     (at 102.2 88.35 270)
@@ -2251,7 +2251,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 31622858-72bf-06b8-4be4-1ae80a873c88)
     (at 103.4 88.35 270)
@@ -2382,7 +2382,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 7bc3d7ac-3a66-f94c-06f5-e5144852c374)
     (at 96.55 101.6 270)
@@ -2504,7 +2504,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 1e9783e8-22c5-5a78-6422-38d85a80e8c8)
     (at 97.75 101.6 270)
@@ -2626,7 +2626,7 @@
     )
   )
   (footprint
-    "tscircuit:ESP32-C3FH4"
+    "Watch:ESP32-C3FH4"
     (layer B.Cu)
     (uuid 161806a0-6940-3f21-1767-7b1e67f0caa3)
     (at 100 97.5 90)
@@ -3256,7 +3256,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 78421c7c-0c91-aa3c-5f1e-c8043530c5bc)
     (at 104 102.6 90)
@@ -3387,7 +3387,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 46ec7600-514a-4ba1-5ba8-21426605f6e3)
     (at 95.9 94.85 0)
@@ -3518,7 +3518,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 4eb0c738-1cff-ab08-774f-e2b80b9f7078)
     (at 92.6 95.2 90)
@@ -3649,7 +3649,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 25b0eb12-670d-c972-5795-582e163879ce)
     (at 102.2 101.6 90)
@@ -3780,7 +3780,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 5357db60-48fa-05bf-3e9c-301e343e5a7d)
     (at 103.9 96.6 90)
@@ -3911,7 +3911,7 @@
     )
   )
   (footprint
-    "tscircuit:inductor_0402"
+    "Watch:inductor_0402"
     (layer B.Cu)
     (uuid 092ecf26-382e-0f3a-798a-ed9a45183406)
     (at 98.35 91.15 90)
@@ -4042,7 +4042,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 734c54e0-7daa-2a81-77f7-ffde6d9a2a3d)
     (at 98.25 93.4 90)
@@ -4173,7 +4173,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 7cd62054-1779-6d6c-5437-04d4401888ec)
     (at 101 101.6 90)
@@ -4304,7 +4304,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 4ecd1d20-308b-28a1-501c-919e2f3bb423)
     (at 105 95.6 270)
@@ -4426,7 +4426,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 1bd26920-64d5-511f-1a82-f4a26624c59d)
     (at 105 91.5 270)
@@ -4557,7 +4557,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 65adf660-5b50-20bf-50f2-4b1e4694757d)
     (at 104.6 93.5 90)
@@ -4679,7 +4679,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 34328040-29d4-aa9f-1f76-d4fe1518ff5d)
     (at 103.9 98.6 90)
@@ -4801,7 +4801,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 67a408e0-17b4-3ce1-68f3-7d5e1664c863)
     (at 105 98.6 90)
@@ -4923,7 +4923,7 @@
     )
   )
   (footprint
-    "tscircuit:test_point_smtpad_circle_d1"
+    "Watch:test_point_smtpad_circle_d1"
     (layer B.Cu)
     (uuid 5a552f74-644d-f22c-22f1-13cc1e6bca94)
     (at 109.4 108.6 0)
@@ -5004,7 +5004,7 @@
     )
   )
   (footprint
-    "tscircuit:40MHZ_2016_9PF_10PPM"
+    "Watch:40MHZ_2016_9PF_10PPM"
     (layer B.Cu)
     (uuid 5515c80c-48ad-462c-3c44-c44c2fdc426c)
     (at 94.6 98 180)
@@ -5194,7 +5194,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 3c9551a0-46f3-2741-5150-fce25baed283)
     (at 94.4 96.15 0)
@@ -5316,7 +5316,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 60c5f40a-0aea-7e36-769a-f0761db49d4a)
     (at 92.4 97.4 90)
@@ -5447,7 +5447,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 66fb3f02-259e-60a2-1bbe-7dbe5d1b5c1e)
     (at 95.3 100.15 90)
@@ -5578,7 +5578,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 14864cfe-572a-2542-3d25-687e2e8b09c2)
     (at 95.7 93.6 0)
@@ -5709,7 +5709,7 @@
     )
   )
   (footprint
-    "tscircuit:inductor_0402"
+    "Watch:inductor_0402"
     (layer B.Cu)
     (uuid 577546c0-61d3-1c61-6c30-f202768ec7a3)
     (at 97.15 92.6 270)
@@ -5840,7 +5840,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 55162380-3f39-6a40-2c77-080067d885c0)
     (at 95.7 91.7 0)
@@ -5971,7 +5971,7 @@
     )
   )
   (footprint
-    "tscircuit:RFECA3216060A1T"
+    "Watch:RFECA3216060A1T"
     (layer B.Cu)
     (uuid 244d2c40-39fa-d7e1-67bd-23fe09751fdd)
     (at 95.17818875219987 88.3591178903578 22.5)
@@ -6087,7 +6087,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor"
+    "Watch:capacitor"
     (layer B.Cu)
     (uuid 702e5060-11e6-4c3f-4c61-b7e2555643fd)
     (at 91.3902826689036 89.92811996305466 112.5)
@@ -6218,7 +6218,7 @@
     )
   )
   (footprint
-    "tscircuit:Q13FC13500004"
+    "Watch:Q13FC13500004"
     (layer B.Cu)
     (uuid 78626dea-3705-8f8a-0a57-4ed64bb42d36)
     (at 100.08 92.3 270)
@@ -6334,7 +6334,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 2470ea7e-473f-87c2-4d10-05fe1ea06c42)
     (at 99.5 89.6 0)
@@ -6465,7 +6465,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 2e555b3a-6fb2-399a-4ef0-e8060d9409a6)
     (at 101.75 93.3 90)
@@ -6596,7 +6596,7 @@
     )
   )
   (footprint
-    "tscircuit:CAP1203-1-AC3-TR"
+    "Watch:CAP1203-1-AC3-TR"
     (layer B.Cu)
     (uuid 755137fe-33f4-599e-0d68-84c24ec56322)
     (at 107.6 91.35 0)
@@ -6908,7 +6908,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 04ceb496-462b-92f6-7877-8eaa371ab04a)
     (at 107.6 88.65 0)
@@ -7039,7 +7039,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 6b333980-1425-0c41-6c82-adfe12d597c3)
     (at 110 92.2 90)
@@ -7161,7 +7161,7 @@
     )
   )
   (footprint
-    "tscircuit:test_point_smtpad_rect_w2_h2"
+    "Watch:test_point_smtpad_rect_w2_h2"
     (layer F.Cu)
     (uuid 7dc22980-7364-53df-6906-7e3e5ea8a89d)
     (at 106.2 94.4 0)
@@ -7242,7 +7242,7 @@
     )
   )
   (footprint
-    "tscircuit:AO3401A"
+    "Watch:AO3401A"
     (layer B.Cu)
     (uuid 77283afe-477a-e6a2-061e-08423b3ed61e)
     (at 107.2 101.6 0)
@@ -7410,7 +7410,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 751b5c8a-33be-7e2a-0d9e-60364efb3e96)
     (at 109.6 102.2 90)
@@ -7532,7 +7532,7 @@
     )
   )
   (footprint
-    "tscircuit:2N7002"
+    "Watch:2N7002"
     (layer B.Cu)
     (uuid 1db6d33a-23a6-0b26-6502-e98659a0381a)
     (at 107.6 105.3 0)
@@ -7700,7 +7700,7 @@
     )
   )
   (footprint
-    "tscircuit:resistor_res0402"
+    "Watch:resistor_res0402"
     (layer B.Cu)
     (uuid 12c88374-58e7-eecc-3b67-9ef43048d34c)
     (at 107 108.4 90)
@@ -7822,7 +7822,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer B.Cu)
     (uuid 3e36191e-2d7a-5922-66d5-349e04db3da2)
     (at 110.2 106 90)
@@ -7953,7 +7953,7 @@
     )
   )
   (footprint
-    "tscircuit:XL-1615RGBC-2812B"
+    "Watch:XL-1615RGBC-2812B"
     (layer F.Cu)
     (uuid 2051d61c-4b5e-9c24-48f0-f19c22bf80a4)
     (at 112.4 100 0)
@@ -8651,7 +8651,7 @@
     )
   )
   (footprint
-    "tscircuit:XL-1615RGBC-2812B"
+    "Watch:XL-1615RGBC-2812B"
     (layer F.Cu)
     (uuid 795245c0-65a9-c1c1-5201-3dc23e58b9c3)
     (at 108.76812408671319 91.23187591328681 45)
@@ -9349,7 +9349,7 @@
     )
   )
   (footprint
-    "tscircuit:XL-1615RGBC-2812B"
+    "Watch:XL-1615RGBC-2812B"
     (layer F.Cu)
     (uuid 230d9260-5d9a-27df-21be-1de25ee99c5d)
     (at 100 87.6 90)
@@ -10047,7 +10047,7 @@
     )
   )
   (footprint
-    "tscircuit:XL-1615RGBC-2812B"
+    "Watch:XL-1615RGBC-2812B"
     (layer F.Cu)
     (uuid 36442138-3474-5ea8-60d3-217809e55e68)
     (at 91.23187591328681 91.23187591328681 135)
@@ -10745,7 +10745,7 @@
     )
   )
   (footprint
-    "tscircuit:XL-1615RGBC-2812B"
+    "Watch:XL-1615RGBC-2812B"
     (layer F.Cu)
     (uuid 3e550360-4252-b6df-3d05-8ee243a22b5d)
     (at 87.6 100 180)
@@ -11443,7 +11443,7 @@
     )
   )
   (footprint
-    "tscircuit:XL-1615RGBC-2812B"
+    "Watch:XL-1615RGBC-2812B"
     (layer F.Cu)
     (uuid 405855c0-2caf-d1c1-1907-4dc2055ec9c3)
     (at 91.23187591328681 108.76812408671319 224.99999999999997)
@@ -12141,7 +12141,7 @@
     )
   )
   (footprint
-    "tscircuit:XL-1615RGBC-2812B"
+    "Watch:XL-1615RGBC-2812B"
     (layer F.Cu)
     (uuid 4fc228a8-1bee-4998-7861-44280cb0d1e8)
     (at 100 112.4 270)
@@ -12839,7 +12839,7 @@
     )
   )
   (footprint
-    "tscircuit:XL-1615RGBC-2812B"
+    "Watch:XL-1615RGBC-2812B"
     (layer F.Cu)
     (uuid 683af30e-06d2-f70e-5a95-04f24402ff0e)
     (at 108.76812408671319 108.76812408671319 315)
@@ -13536,7 +13536,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer F.Cu)
     (uuid 5f037aec-3f94-8914-21d3-72ec7cc49114)
     (at 112.12903024909919 102.57810496614022 180)
@@ -13667,7 +13667,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer F.Cu)
     (uuid 67e5a0a0-7b8e-249f-70c9-57625d20d363)
     (at 110.84528436852851 93.98836070894542 224.99999999999997)
@@ -13798,7 +13798,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer F.Cu)
     (uuid 01ac8680-1555-0a7f-28fd-8e7e3ca6127d)
     (at 102.57810496614022 87.87096975090081 270)
@@ -13929,7 +13929,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer F.Cu)
     (uuid 5e56f746-36f0-88da-33c7-f706617f891a)
     (at 89.15471563147149 93.98836070894542 315)
@@ -14060,7 +14060,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer F.Cu)
     (uuid 490340c4-4c44-3f5c-1e74-408476d33f9c)
     (at 87.87096975090081 97.42189503385978 0)
@@ -14191,7 +14191,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer F.Cu)
     (uuid 0aa73260-1e4f-b65f-31f8-3a5e45a0be5d)
     (at 89.15471563147149 106.01163929105458 44.99999999999994)
@@ -14322,7 +14322,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer F.Cu)
     (uuid 63849280-772d-167f-752a-65826181e183)
     (at 97.42189503385978 112.12903024909919 90)
@@ -14453,7 +14453,7 @@
     )
   )
   (footprint
-    "tscircuit:capacitor_cap0402_nonpolarized"
+    "Watch:capacitor_cap0402_nonpolarized"
     (layer F.Cu)
     (uuid 354db216-694a-51ea-07e2-55ea5985a616)
     (at 106.01163929105458 110.84528436852851 135)

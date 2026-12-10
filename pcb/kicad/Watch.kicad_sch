@@ -1,7 +1,7 @@
 (kicad_sch
   (version 20250114)
-  (generator circuit-json-to-kicad)
-  (generator_version 0.0.1)
+  (generator "eeschema")
+  (generator_version "9.0")
   (uuid c8697c2a-e181-434a-8000-37f59c5138e1)
   (paper
     A1
@@ -35,7 +35,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:TYPE-C_16PIN_2MD_073"
+      (property "Footprint" "Watch:TYPE-C_16PIN_2MD_073"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -387,7 +387,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:resistor_res0402"
+      (property "Footprint" "Watch:resistor_res0402"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -549,7 +549,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:test_point_smtpad_rect_w3_2_h2_4"
+      (property "Footprint" "Watch:test_point_smtpad_rect_w3_2_h2_4"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -707,7 +707,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:TP4054-42-SOT25R"
+      (property "Footprint" "Watch:TP4054-42-SOT25R"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -897,7 +897,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:capacitor_cap0402_nonpolarized"
+      (property "Footprint" "Watch:capacitor_cap0402_nonpolarized"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -1069,7 +1069,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:AP2112K-3_3TRG1_MS"
+      (property "Footprint" "Watch:AP2112K-3_3TRG1_MS"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -1259,7 +1259,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:resistor_res0402"
+      (property "Footprint" "Watch:resistor_res0402"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -1421,7 +1421,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:resistor_res0402"
+      (property "Footprint" "Watch:resistor_res0402"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -1583,7 +1583,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:resistor_res0402"
+      (property "Footprint" "Watch:resistor_res0402"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -1745,7 +1745,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:ESP32-C3FH4"
+      (property "Footprint" "Watch:ESP32-C3FH4"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -2439,7 +2439,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:capacitor_cap0402_nonpolarized"
+      (property "Footprint" "Watch:capacitor_cap0402_nonpolarized"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -2611,7 +2611,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:inductor_0402"
+      (property "Footprint" "Watch:inductor_0402"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -3125,7 +3125,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:capacitor_cap0402_nonpolarized"
+      (property "Footprint" "Watch:capacitor_cap0402_nonpolarized"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -3297,7 +3297,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:capacitor_cap0402_nonpolarized"
+      (property "Footprint" "Watch:capacitor_cap0402_nonpolarized"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -3469,7 +3469,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:resistor_res0402"
+      (property "Footprint" "Watch:resistor_res0402"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -3631,7 +3631,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:test_point_smtpad_circle_d1"
+      (property "Footprint" "Watch:test_point_smtpad_circle_d1"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -3789,7 +3789,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:40MHZ_2016_9PF_10PPM"
+      (property "Footprint" "Watch:40MHZ_2016_9PF_10PPM"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -4059,7 +4059,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:resistor_res0402"
+      (property "Footprint" "Watch:resistor_res0402"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -4221,7 +4221,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:capacitor_cap0402_nonpolarized"
+      (property "Footprint" "Watch:capacitor_cap0402_nonpolarized"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -4393,7 +4393,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:inductor_0402"
+      (property "Footprint" "Watch:inductor_0402"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -4907,7 +4907,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:RFECA3216060A1T"
+      (property "Footprint" "Watch:RFECA3216060A1T"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -5043,7 +5043,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:capacitor"
+      (property "Footprint" "Watch:capacitor"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -5215,7 +5215,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:Q13FC13500004"
+      (property "Footprint" "Watch:Q13FC13500004"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -5439,7 +5439,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:CAP1203-1-AC3-TR"
+      (property "Footprint" "Watch:CAP1203-1-AC3-TR"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -5701,7 +5701,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:test_point_smtpad_rect_w2_h2"
+      (property "Footprint" "Watch:test_point_smtpad_rect_w2_h2"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -5859,7 +5859,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:AO3401A"
+      (property "Footprint" "Watch:AO3401A"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -6217,7 +6217,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:resistor_res0402"
+      (property "Footprint" "Watch:resistor_res0402"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -6379,7 +6379,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:2N7002"
+      (property "Footprint" "Watch:2N7002"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -6713,7 +6713,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:XL-1615RGBC-2812B"
+      (property "Footprint" "Watch:XL-1615RGBC-2812B"
         (id 2)
         (at -1.778 0 90)
         (effects
@@ -6885,7 +6885,7 @@
           )
         )
       )
-      (property "Footprint" "tscircuit:XL-1615RGBC-2812B"
+      (property "Footprint" "Watch:XL-1615RGBC-2812B"
         (id 2)
         (at -1.778 0 90)
         (effects

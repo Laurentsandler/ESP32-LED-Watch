@@ -1,7 +1,7 @@
 {
   "version": 1,
   "head": {
-    "generator": "circuit-json-to-kicad",
+    "generator": "watch-to-kicad",
     "generator_version": "0.0.1",
     "project_name": "Watch",
     "created": "2026-12-09T17:03:10.811Z",
