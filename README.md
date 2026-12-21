@@ -52,7 +52,8 @@ Touch the case → CAP1203 pulls GPIO3 low → ESP32 wakes, reads its RTC, shows
 Top / bottom: [pcb_top.svg](images/pcb_top.svg) · [pcb_bottom.svg](images/pcb_bottom.svg)
 
 ### Schematic
-![Schematic](images/schematic.png)
+<img width="2600" height="1300" alt="schematic_photo" src="https://github.com/user-attachments/assets/8c26fb60-4dee-47ea-8e19-0964705dce4d" />
+
 
 ### CAD / full assembly
 Full Assembly:
