@@ -3,10 +3,11 @@ title: "Light watch"
 github: "https://github.com/Laurentsandler/ESP32-LED-Watch/tree/main"
 description: "An aesthetically pleasing watch that displays time using lights."
 created_at: "2026-12-09"
-total_time: "32h"
+total_time: "33h"
 ---
 
 # December 9, 2026: Brainstormed
+<!-- fabricate:entry 5648 -->
 
 I got this idea for a watch that displays the hour with 8 lights in a circle under some plastic, with a capacitive button underneath to switch between hours mins and seconds. 
 
@@ -22,7 +23,8 @@ chatgpt render:
 
 **Total time spent: 3h**
 
-# December 9, 2026: Started on the pcb schematic
+# December 9, 2026 (entry 2): Started on the pcb schematic
+<!-- fabricate:entry 5650 -->
 
 I started working on the schematic for the watch. I based it off an ESP32 C3 and because this was a watch I added two separate clock modules, or quartz timing modules: one for the ESP32 and one low-power one that keeps the time.
 
@@ -34,7 +36,8 @@ This took quite a bit of time as I needed to research how to use every single co
 
 **Total time spent: 6h**
 
-# December 9, 2026: Finished the schematic
+# December 9, 2026 (entry 3): Finished the schematic
+<!-- fabricate:entry 5651 -->
 
 I finished the schematic, adding all of the lights and their supporting capacitors, as well as adding the touch chip responsible for sensing the capacitive touch of foil that will be pressed on the top of the watch. Then I generally cleaned up the schematic as well. 
 
@@ -42,7 +45,8 @@ I finished the schematic, adding all of the lights and their supporting capacito
 
 **Total time spent: 5h**
 
-# December 9, 2026: Started on the pcb
+# December 9, 2026 (entry 4): Started on the pcb
+<!-- fabricate:entry 5654 -->
 
 Using Expressive's documentation, I started to lay out all the components I needed, including the antenna, and I placed some battery pads to charge the battery. I also placed test points in case I need to test the circuit. The following is the bottom side and it has the USB-C connector and most of the components:
 
@@ -54,7 +58,8 @@ And then next is the top side, which contains a pad for me to solder on a wire g
 
 **Total time spent: 5h 30m**
 
-# December 9, 2026: Routed PCB
+# December 9, 2026 (entry 5): Routed PCB
+<!-- fabricate:entry 5659 -->
 
 I started to route the PCB. I chose four layers. I initially tried with just two layers but because I had those antenna traces that needed to be on one singular layer, it got way too crowded and difficult. I had to switch to four layers. This also helped me be a bit more organized and it helped me keep my trace at a reasonable width to carry power and data as well:
 
@@ -73,6 +78,7 @@ Inner 2:
 **Total time spent: 4h 30m**
 
 # December 10, 2026: Wrote the firmware
+<!-- fabricate:entry 5768 -->
 
 I wrote the firmware and I configured it so that on first wake it connects to your predetermined Wi-Fi and it gets the synced NTP time. Then it disconnects from the Wi-Fi and it uses the internal clock to keep the time while the ESP32 is in low-power mode.
 
@@ -82,7 +88,8 @@ When you press the capacitive touch button (which you might have to configure in
 
 **Total time spent: 2h 30m**
 
-# December 10, 2026: Designed case
+# December 10, 2026 (entry 2): Designed case
+<!-- fabricate:entry 5790 -->
 
 I designed the case in Onshape based on my previous mockup. I adjusted it to fit the board. I adjusted the design to fit my board with the cutout for a USB-C port and separators between the LEDs in the case and the capacitive touchler (to make sure that the light does not bleed through).
 
@@ -101,10 +108,23 @@ band:
 
 **Total time spent: 2h**
 
-# December 10, 2026: Created the GitHub repo. 
+# December 10, 2026 (entry 3): Created the GitHub repo.
+<!-- fabricate:entry 5793 -->
 
 I created the GitHub repo and wrote all of the documentation for it. I uploaded all the CAD, firmware, images, and PCB files, as well as the journal, readmes, etc. I added my watch render and this took quite some time. 
 
 ![](https://fabricate.hackclub-assets.com/8df77d6a5c39f87638c08a479428781de98820daefc9003eabf126854d126377/image-png/image.png)
 
 **Total time spent: 3h 30m**
+
+# December 21, 2026: Fixed brought up issues.
+<!-- fabricate:entry 7265 -->
+
+Seems like I forgot to put in the AliExpress card screenshot, so I put that in. Also, I took a screenshot of the full JLCPCB cart.
+
+The reason why it's so expensive is because it needs standard assembly, because the components are so small to fit in such a small form factor, as well as because their components are placed on both sides. One side has the lights, and the other side has all the other main electronics responsible for charging the battery, the ESP32, and the USB-C port. That's why it's unusually high, although I did take as many cost-saving measures as possible. 
+
+I also tidied up my schematic to make it a bit more readable:
+![](https://fabricate.hackclub-assets.com/68c8bac9727d3a981f839f1b10355d203fd31c0b9c21ab0ab5ecda076f319753/image-png/schematic_photo.png)
+
+**Total time spent: 1h**
