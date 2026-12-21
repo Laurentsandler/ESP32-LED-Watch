@@ -88,7 +88,7 @@ images/                  screenshots + journal images
 - Timekeeping is ±20 ppm (~10 min/year); after a full battery disconnect the time resets to the firmware build time.
 
 ## Bill of Materials
-Prices: the JLCPCB order (5 PCBs, 2 assembled boards, all SMD parts) is the actual quote: $131.83 + $11.75 shipping + $39.57 customs. Component unit prices are listed for reference only (included in the JLC order). EUR items converted at ~1.10 USD/EUR. Full CSV: [BOM.csv](BOM.csv)
+Prices: the JLCPCB order (5 PCBs, 2 assembled boards, all SMD parts) is the actual quote (Dec 21, 2026): $131.48 ($8.00 PCB + $123.48 PCBA) + $11.75 shipping + $39.57 customs (from prior quote). Battery and strap totals include shipping/taxes/fees from checkout screenshots. Component unit prices are listed for reference only (included in the JLC order). Full CSV: [BOM.csv](BOM.csv)
 
 | Item | MPN | Designators | Qty/board | Unit (USD) | Line total (USD) | Link |
 |---|---|---|---|---|---|---|
@@ -117,11 +117,11 @@ Prices: the JLCPCB order (5 PCBs, 2 assembled boards, all SMD parts) is the actu
 | AO3401A | AO3401A | Q1 | 1 | 0.0792 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C15127.html) |
 | 2N7002 | 2N7002 | Q2 | 1 | 0.0151 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C8545.html) |
 | XL-1615RGBC-2812B | XL-1615RGBC-2812B | F1,F2,F3,F4,F5,F6,F7,F8 | 8 | 0.0591 | incl. in JLC order | [link](https://www.lcsc.com/product-detail/C5349954.html) |
-| LiPo battery | 501220 3.7V 80mAh 12x20x5mm (2-pack, EUR 9.90) | BAT_P/BAT_N | 1 | 10.89 | 10.89 | [link](https://www.amazon.fr/dp/B0H2Y86LWW) |
-| Watch strap | 20 mm nylon loop band |  | 1 | 1.10 | 2.20 | [link](https://fr.aliexpress.com/item/1005007226582212.html) |
-| JLCPCB order | 5x 4-layer 0.8 mm PCBs + PCBA of 2 boards (both sides) + all SMD parts above |  | 1 | 131.83 | 131.83 | [link](https://jlcpcb.com/quote) |
+| LiPo battery | 501220 3.7V 80mAh 12x20x5mm (2-pack, EUR 9.90) | BAT_P/BAT_N | 1 | 15.28 | 15.28 | [link](https://www.amazon.fr/dp/B0H2Y86LWW) |
+| Watch strap | 20 mm nylon loop band |  | 1 | 9.76 | 9.76 | [link](https://fr.aliexpress.com/item/1005007226582212.html) |
+| JLCPCB order | 5x 4-layer 0.8 mm PCBs + PCBA of 2 boards (both sides) + all SMD parts above |  | 1 | 131.48 | 131.48 | [link](https://jlcpcb.com/quote) |
 | Shipping | JLCPCB shipping |  | 1 | 11.75 | 11.75 | [link](https://jlcpcb.com/quote) |
 | Customs duties & taxes | Import duties/VAT on JLC order |  | 1 | 39.57 | 39.57 | [link](https://jlcpcb.com/quote) |
-| **Total including shipping** | | | | | **196.24** | |
+| **Total including shipping** | | | | | **207.84** | |
 
-JLCPCB order alone (PCB + assembly + parts + shipping + customs): $183.15.
+JLCPCB order alone (PCB + assembly + parts + shipping + customs): $182.80.

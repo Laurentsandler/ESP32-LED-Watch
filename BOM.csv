@@ -24,9 +24,9 @@ CAP1203-1-AC3-TR,CAP1203-1-AC3-TR,U5,1,2,1.7276,incl. in JLC order,JLCPCB/LCSC (
 AO3401A,AO3401A,Q1,1,2,0.0792,incl. in JLC order,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C15127.html,C15127 - JLC Basic (unit price for reference)
 2N7002,2N7002,Q2,1,2,0.0151,incl. in JLC order,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C8545.html,C8545 - JLC Basic (unit price for reference)
 XL-1615RGBC-2812B,XL-1615RGBC-2812B,"F1,F2,F3,F4,F5,F6,F7,F8",8,16,0.0591,incl. in JLC order,JLCPCB/LCSC (assembled by JLC),https://www.lcsc.com/product-detail/C5349954.html,C5349954 - JLC Extended (unit price for reference)
-LiPo battery,"501220 3.7V 80mAh 12x20x5mm (2-pack, EUR 9.90)",BAT_P/BAT_N,1,1 pack,10.89,10.89,Amazon.fr,https://www.amazon.fr/dp/B0H2Y86LWW,"EUR 9.90 per 2-pack; cut JST plug, solder to pads"
-Watch strap,20 mm nylon loop band,,1,2,1.10,2.20,AliExpress,https://fr.aliexpress.com/item/1005007226582212.html,EUR 1.00 each (price shown at time of writing)
-JLCPCB order,5x 4-layer 0.8 mm PCBs + PCBA of 2 boards (both sides) + all SMD parts above,,1,1,131.83,131.83,JLCPCB,https://jlcpcb.com/quote,Merchandise total from actual JLC quote
-Shipping,JLCPCB shipping,,1,1,11.75,11.75,JLCPCB,https://jlcpcb.com/quote,From JLC quote
-Customs duties & taxes,Import duties/VAT on JLC order,,1,1,39.57,39.57,JLCPCB,https://jlcpcb.com/quote,From JLC quote
-Total including shipping,,,,,,196.24,,,Everything: JLC order + shipping + customs + LiPo battery + watch strap
+LiPo battery,"501220 3.7V 80mAh 12x20x5mm (2-pack, EUR 9.90)",BAT_P/BAT_N,1,1 pack,15.28,15.28,Amazon.fr,https://www.amazon.fr/dp/B0H2Y86LWW,"$10.64 item (EUR 9.90) + $4.29 shipping (EUR 3.99) + $0.35 FX fee; EUR 13.89 / USD 15.28 total"
+Watch strap,20 mm nylon loop band,,1,1,9.76,9.76,AliExpress,https://fr.aliexpress.com/item/1005007226582212.html,"$1.47 item + $1.99 shipping + $6.30 est. import charges (USD 9.76 total)"
+JLCPCB order,5x 4-layer 0.8 mm PCBs + PCBA of 2 boards (both sides) + all SMD parts above,,1,1,131.48,131.48,JLCPCB,https://jlcpcb.com/quote,"Actual JLC quote (Dec 21, 2026): PCB $8.00 + PCBA $123.48 (setup $51.50, stencil $16.54, parts $14.43, feeders $38.75, SMT $1.76, packaging $0.50)"
+Shipping,JLCPCB shipping,,1,1,11.75,11.75,JLCPCB,https://jlcpcb.com/quote,From prior JLC quote (not shown in Dec 21 screenshot)
+Customs duties & taxes,Import duties/VAT on JLC order,,1,1,39.57,39.57,JLCPCB,https://jlcpcb.com/quote,From prior JLC quote (not shown in Dec 21 screenshot)
+Total including shipping,,,,,,207.84,,,Everything: JLC order + shipping + customs + LiPo battery + watch strap
